@@ -5,9 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2022-23 Season | KoMet Wrestling</title>
   <meta name="description" content="The 2022-23 Kasson-Mantorville KoMets wrestling season: lineup, results and coaches.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../spotlight.css">
   <link rel="icon" href="../assets/favicon.png">
@@ -42,6 +40,11 @@
       
     </section>
 
+    <figure class="season-photo">
+      <img src="../assets/seasons/2023/01.jpg" alt="2022-23 KoMet Wrestling" loading="eager">
+      <figcaption>2022-23 &middot; from the yearbook</figcaption>
+    </figure>
+
     <section class="season-lineup">
       <div class="section-head">
         <h2>Roster</h2>
@@ -61,7 +64,7 @@
             <tr><td class="l-wt">152</td><td class="l-name">Luke Swanson</td><td>11th</td><td class="l-rec">35-6</td><td class="l-post">2nd at state</td></tr>
             <tr><td class="l-wt">152</td><td class="l-name">Logan Vaughan</td><td>13th</td><td class="l-rec">0-0</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">160</td><td class="l-name">Dominic Mann</td><td>11th</td><td class="l-rec">36-13</td><td class="l-post">Section 1st</td></tr>
-            <tr class="champ-row"><td class="l-wt">170</td><td class="l-name">Cole Glazier <span class="star">State champ</span></td><td>12th</td><td class="l-rec">51-1</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">170</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2023-all.pdf" target="_blank">Cole Glazier</a> <span class="star">State champ</span></td><td>12th</td><td class="l-rec">51-1</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">182</td><td class="l-name">Owen Nelson</td><td>10th</td><td class="l-rec">27-16</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">182</td><td class="l-name">Kail Wynia</td><td>13th</td><td class="l-rec">1-3</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">195</td><td class="l-name">Eli Richardson</td><td>12th</td><td class="l-rec">39-12</td><td class="l-post">Section 1st</td></tr>
@@ -105,5 +108,19 @@
     <p class="copy">&copy; 2026 Kasson-Mantorville KoMet Wrestling</p>
   </footer>
 
+
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body>
 </html>

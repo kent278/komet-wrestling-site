@@ -4,9 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2010-11 Season | KoMet Wrestling</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../spotlight.css">
   <link rel="icon" href="../assets/favicon.png">
@@ -87,7 +85,7 @@
             <tr><td class="l-wt">152#</td><td class="l-name">Corben Hansen</td><td>10th</td><td class="l-rec">30-14</td><td class="l-post">Section 2nd</td></tr>
             <tr><td class="l-wt">160#</td><td class="l-name">Zach Schreiber</td><td>12th</td><td class="l-rec">20-8</td><td class="l-post">Section 3rd</td></tr>
             <tr><td class="l-wt">171#</td><td class="l-name">Darrin Allen</td><td>11th</td><td class="l-rec">30-12</td><td class="l-post">Section 3rd</td></tr>
-            <tr class="champ-row"><td class="l-wt">189#</td><td class="l-name">Broc Berge <span class="star">State champ</span></td><td>10th</td><td class="l-rec">37-1</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">189#</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2011-all.pdf" target="_blank">Broc Berge</a> <span class="star">State champ</span></td><td>10th</td><td class="l-rec">37-1</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">215#</td><td class="l-name">Harrison Barnes</td><td>10th</td><td class="l-rec">7-20</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">285#</td><td class="l-name">Sam Stoll</td><td>9th</td><td class="l-rec">39-6</td><td class="l-post">2nd at state</td></tr>
 </tbody>
@@ -167,5 +165,19 @@
     <nav class="season-nav"><a href="2010.html">&larr; 2009-10</a> | <a href="2012.html">2011-12 &rarr;</a></nav>
   </main>
   <footer><p class="copy">&copy; 2026 Kasson-Mantorville KoMet Wrestling</p></footer>
+
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body>
 </html>

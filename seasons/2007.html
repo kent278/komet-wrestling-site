@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2006-07 Season | KoMet Wrestling</title><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../spotlight.css"><link rel="icon" href="../assets/favicon.png"></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2006-07 Season | KoMet Wrestling</title><link rel="stylesheet" href="../assets/fonts/fonts.css"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../spotlight.css"><link rel="icon" href="../assets/favicon.png"></head><body>
   <header class="masthead"><a class="brand" href="../index.html"><img src="../assets/komets-logo-ondark.png" alt="KoMets"><span>Wrestling</span></a><nav><a href="../index.html#history">All seasons</a></nav><a class="btn btn-small" href="../index.html#alumni">Stay in the loop</a></header>
   <main>
     <section class="season-hero"><a class="season-back" href="../index.html#history">&larr; Every team since 1956</a><div class="season-head"><div><p class="kicker">Season</p><h1>2006<span>-</span>07</h1></div></div>
@@ -19,7 +19,7 @@
             <tr><td class="l-wt">Feb.</td><td class="l-name">10th Lake City</td><td>W</td><td class="l-rec">47-10</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">Feb.</td><td class="l-name">12th Cannon Falls</td><td>W</td><td class="l-rec">39-21</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">Feb.</td><td class="l-name">12th Caledonia</td><td>W</td><td class="l-rec">38-18</td><td class="l-post"></td></tr>
-            <tr class="champ-row"><td class="l-wt">103#</td><td class="l-name">Garret Garness <span class="star">State champ</span></td><td>8</td><td class="l-rec">37-4</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">103#</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2007-Garness-103.pdf" target="_blank">Garret Garness</a> <span class="star">State champ</span></td><td>8</td><td class="l-rec">37-4</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">112#</td><td class="l-name">Donovan Sullivan</td><td>9</td><td class="l-rec">24-16</td><td class="l-post">Section 5th</td></tr>
             <tr><td class="l-wt">119#</td><td class="l-name">Miles Brannan</td><td>9</td><td class="l-rec">11-16</td><td class="l-post">SE at state</td></tr>
             <tr><td class="l-wt">125#</td><td class="l-name">Cameron Ruehmann</td><td>9</td><td class="l-rec">16-22</td><td class="l-post">Section 5th</td></tr>
@@ -74,4 +74,18 @@
     </section>
     <section class="season-photos"><div class="photos-empty"><h2>Got pictures from 2006-07?</h2><p>Team photos, tournament shots, newspaper clippings.</p><a class="btn btn-light" href="../index.html#alumni">Send us photos</a></div></section>
     <nav class="season-nav"><a href="2006.html">&larr; 2005-06</a> | <a href="2008.html">2007-08 &rarr;</a></nav>
-  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer></body></html>
+  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
+</body></html>

@@ -5,9 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2021-22 Season | KoMet Wrestling</title>
   <meta name="description" content="The 2021-22 Kasson-Mantorville KoMets wrestling season: lineup, results and coaches.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../spotlight.css">
   <link rel="icon" href="../assets/favicon.png">
@@ -42,6 +40,11 @@
       <p class='team-note'>State Team Runner-up</p>
     </section>
 
+    <figure class="season-photo">
+      <img src="../assets/seasons/2022/01.jpg" alt="2021-22 KoMet Wrestling" loading="eager">
+      <figcaption>2021-22 &middot; from the yearbook</figcaption>
+    </figure>
+
     <section class="season-lineup">
       <div class="section-head">
         <h2>Roster</h2>
@@ -65,7 +68,7 @@
             <tr><td class="l-wt">160</td><td class="l-name">Geo Ruffo</td><td>12th</td><td class="l-rec">0-0</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">170</td><td class="l-name">Cole Glazier</td><td>11th</td><td class="l-rec">45-8</td><td class="l-post">Section 2nd</td></tr>
             <tr><td class="l-wt">182</td><td class="l-name">Kail Wynia</td><td>12th</td><td class="l-rec">48-4</td><td class="l-post">Section 3rd</td></tr>
-            <tr class="champ-row"><td class="l-wt">195</td><td class="l-name">Bennett Berge <span class="star">State champ</span></td><td>12th</td><td class="l-rec">52-0</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">195</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2022-all.pdf" target="_blank">Bennett Berge</a> <span class="star">State champ</span></td><td>12th</td><td class="l-rec">52-0</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">195</td><td class="l-name">Jackson Kennedy</td><td>13th</td><td class="l-rec">0-0</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">220</td><td class="l-name">Heath Parrish</td><td>11th</td><td class="l-rec">24-15</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">220</td><td class="l-name">Anthony Tucker</td><td>12th</td><td class="l-rec">0-0</td><td class="l-post"></td></tr>
@@ -108,5 +111,19 @@
     <p class="copy">&copy; 2026 Kasson-Mantorville KoMet Wrestling</p>
   </footer>
 
+
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body>
 </html>

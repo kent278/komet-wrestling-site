@@ -4,9 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2009-10 Season | KoMet Wrestling</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../spotlight.css">
   <link rel="icon" href="../assets/favicon.png">
@@ -77,7 +75,7 @@
             <tr><td class="l-wt">Mar.</td><td class="l-name">4th Adrian Area</td><td>W</td><td class="l-rec">35-18</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">Mar.</td><td class="l-name">5th Foley</td><td>L</td><td class="l-rec">31-17</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">Mar.</td><td class="l-name">6th Milaca/Faith Christian</td><td>W</td><td class="l-rec">45-4</td><td class="l-post"></td></tr>
-            <tr class="champ-row"><td class="l-wt">103#</td><td class="l-name">Nate Thomas <span class="star">State champ</span></td><td>9th</td><td class="l-rec">46-4</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">103#</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2010-Thomas-106.pdf" target="_blank">Nate Thomas</a> <span class="star">State champ</span></td><td>9th</td><td class="l-rec">46-4</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">112#</td><td class="l-name">Tony Morrow</td><td>11th</td><td class="l-rec">34-6</td><td class="l-post">Section 1st</td></tr>
             <tr><td class="l-wt">119#</td><td class="l-name">Donny Sullivan</td><td>12th</td><td class="l-rec">35-14</td><td class="l-post">Section 2nd</td></tr>
             <tr><td class="l-wt">125#</td><td class="l-name">Coltan Laganiere</td><td>9th</td><td class="l-rec">38-12</td><td class="l-post">4th at state</td></tr>
@@ -169,5 +167,19 @@
     <nav class="season-nav"><a href="2009.html">&larr; 2008-09</a> | <a href="2011.html">2010-11 &rarr;</a></nav>
   </main>
   <footer><p class="copy">&copy; 2026 Kasson-Mantorville KoMet Wrestling</p></footer>
+
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body>
 </html>

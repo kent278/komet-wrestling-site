@@ -4,9 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2013-14 Season | KoMet Wrestling</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../spotlight.css">
   <link rel="icon" href="../assets/favicon.png">
@@ -87,7 +85,7 @@
             <tr><td class="l-wt">132#</td><td class="l-name">Will Jensen</td><td>8th</td><td class="l-rec">0-5</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">138#</td><td class="l-name">Gabe Shea</td><td>10th</td><td class="l-rec">4-0</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">138#</td><td class="l-name">Brett Paulson</td><td>8th</td><td class="l-rec">2-11</td><td class="l-post"></td></tr>
-            <tr class="champ-row"><td class="l-wt">145#</td><td class="l-name">Brady Berge <span class="star">State champ</span></td><td>9th</td><td class="l-rec">50-0</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">145#</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2014-all.pdf" target="_blank">Brady Berge</a> <span class="star">State champ</span></td><td>9th</td><td class="l-rec">50-0</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">152#</td><td class="l-name">Aaron Berge</td><td>10th</td><td class="l-rec">34-10</td><td class="l-post">Section 3rd</td></tr>
             <tr><td class="l-wt">160#</td><td class="l-name">Noah Ryan</td><td>9th</td><td class="l-rec">26-17</td><td class="l-post">Section 3rd</td></tr>
             <tr><td class="l-wt">170#</td><td class="l-name">Andy Bigelow</td><td>10th</td><td class="l-rec">34-12</td><td class="l-post">Section 1st</td></tr>
@@ -96,7 +94,7 @@
             <tr><td class="l-wt">195#</td><td class="l-name">Chase O&#x27;Connor</td><td>11th</td><td class="l-rec">35-16</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">220#</td><td class="l-name">DJ Allen</td><td>9th</td><td class="l-rec">0-3</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">220#</td><td class="l-name">Bryce Seljan</td><td>12th</td><td class="l-rec">34-10</td><td class="l-post">Section 3rd</td></tr>
-            <tr class="champ-row"><td class="l-wt">285#</td><td class="l-name">Sam Stoll <span class="star">State champ</span></td><td>12th</td><td class="l-rec">46-0</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">285#</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2014-all.pdf" target="_blank">Sam Stoll</a> <span class="star">State champ</span></td><td>12th</td><td class="l-rec">46-0</td><td class="l-post">1st at state</td></tr>
 </tbody>
         </table>
       </div>
@@ -172,5 +170,19 @@
     <nav class="season-nav"><a href="2013.html">&larr; 2012-13</a> | <a href="2015.html">2014-15 &rarr;</a></nav>
   </main>
   <footer><p class="copy">&copy; 2026 Kasson-Mantorville KoMet Wrestling</p></footer>
+
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body>
 </html>

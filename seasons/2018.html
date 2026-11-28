@@ -5,9 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2017-18 Season | KoMet Wrestling</title>
   <meta name="description" content="The 2017-18 Kasson-Mantorville KoMets wrestling season: lineup, results and coaches.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../spotlight.css">
   <link rel="icon" href="../assets/favicon.png">
@@ -61,11 +59,11 @@
             <tr><td class="l-wt">120</td><td class="l-name">Robby Horsman</td><td>11th</td><td class="l-rec">43-9</td><td class="l-post">3rd at state</td></tr>
             <tr><td class="l-wt">126</td><td class="l-name">Matthew Harfmann</td><td>11th</td><td class="l-rec">27-9</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">126</td><td class="l-name">Tanner Paulson</td><td>10th</td><td class="l-rec">34-13</td><td class="l-post"></td></tr>
-            <tr class="champ-row"><td class="l-wt">132</td><td class="l-name">Bennett Berge <span class="star">State champ</span></td><td>8th</td><td class="l-rec">42-8</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">132</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2018-all.pdf" target="_blank">Bennett Berge</a> <span class="star">State champ</span></td><td>8th</td><td class="l-rec">42-8</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">138</td><td class="l-name">Nic VanOort</td><td>11th</td><td class="l-rec">22-17</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">145</td><td class="l-name">Dalton Andrist</td><td>11th</td><td class="l-rec">32-8</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">152</td><td class="l-name">Ethan Shea</td><td>12th</td><td class="l-rec">38-12</td><td class="l-post">3rd at state</td></tr>
-            <tr class="champ-row"><td class="l-wt">160</td><td class="l-name">Patrick Kennedy <span class="star">State champ</span></td><td>10th</td><td class="l-rec">30-0</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">160</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2018-all.pdf" target="_blank">Patrick Kennedy</a> <span class="star">State champ</span></td><td>10th</td><td class="l-rec">30-0</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">170</td><td class="l-name">Jim Paulson</td><td>12th</td><td class="l-rec">38-14</td><td class="l-post">Section 5th</td></tr>
             <tr><td class="l-wt">182</td><td class="l-name">Garsen Schorr</td><td>11th</td><td class="l-rec">36-10</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">220</td><td class="l-name">Brett Paulson</td><td>12th</td><td class="l-rec">23-15</td><td class="l-post"></td></tr>
@@ -115,5 +113,19 @@
     <p class="copy">&copy; 2026 Kasson-Mantorville KoMet Wrestling</p>
   </footer>
 
+
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body>
 </html>

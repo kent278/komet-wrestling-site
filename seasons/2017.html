@@ -5,9 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>2016-17 Season | KoMet Wrestling</title>
   <meta name="description" content="The 2016-17 Kasson-Mantorville KoMets wrestling season: lineup, results and coaches.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../spotlight.css">
   <link rel="icon" href="../assets/favicon.png">
@@ -64,17 +62,17 @@
             <tr><td class="l-wt">126</td><td class="l-name">Nic VanOort</td><td>10th</td><td class="l-rec">20-13</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">126</td><td class="l-name">Tanner Paulson</td><td>9th</td><td class="l-rec">5-5</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">132</td><td class="l-name">Brady Laumb</td><td>12th</td><td class="l-rec">29-15</td><td class="l-post"></td></tr>
-            <tr class="champ-row"><td class="l-wt">138</td><td class="l-name">Keaten Schorr <span class="star">State champ</span></td><td>12th</td><td class="l-rec">46-3</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">138</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2017-all.pdf" target="_blank">Keaten Schorr</a> <span class="star">State champ</span></td><td>12th</td><td class="l-rec">46-3</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">145</td><td class="l-name">Isaac Haman</td><td>12th</td><td class="l-rec">41-10</td><td class="l-post">5th at state</td></tr>
             <tr><td class="l-wt">152</td><td class="l-name">Ethan Shea</td><td>11th</td><td class="l-rec">30-13</td><td class="l-post">Section 5th</td></tr>
             <tr><td class="l-wt">152</td><td class="l-name">Jacob Keller</td><td>9th</td><td class="l-rec">9-9</td><td class="l-post"></td></tr>
-            <tr class="champ-row"><td class="l-wt">160</td><td class="l-name">Brady Berge <span class="star">State champ</span></td><td>12th</td><td class="l-rec">48-0</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">160</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2017-all.pdf" target="_blank">Brady Berge</a> <span class="star">State champ</span></td><td>12th</td><td class="l-rec">48-0</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">160</td><td class="l-name">Dalton Andrist</td><td>10th</td><td class="l-rec">17-1</td><td class="l-post"></td></tr>
-            <tr class="champ-row"><td class="l-wt">170</td><td class="l-name">Patrick Kennedy <span class="star">State champ</span></td><td>9th</td><td class="l-rec">46-2</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">170</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2017-all.pdf" target="_blank">Patrick Kennedy</a> <span class="star">State champ</span></td><td>9th</td><td class="l-rec">46-2</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">182</td><td class="l-name">Garsen Schorr</td><td>10th</td><td class="l-rec">25-12</td><td class="l-post">Section 1st</td></tr>
             <tr><td class="l-wt">182</td><td class="l-name">Will Jensen</td><td>11th</td><td class="l-rec">3-3</td><td class="l-post">Section 1st</td></tr>
             <tr><td class="l-wt">195</td><td class="l-name">Jim Paulson</td><td>11th</td><td class="l-rec">32-16</td><td class="l-post"></td></tr>
-            <tr class="champ-row"><td class="l-wt">220</td><td class="l-name">Noah Ryan <span class="star">State champ</span></td><td>12th</td><td class="l-rec">43-1</td><td class="l-post">1st at state</td></tr>
+            <tr class="champ-row"><td class="l-wt">220</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2017-all.pdf" target="_blank">Noah Ryan</a> <span class="star">State champ</span></td><td>12th</td><td class="l-rec">43-1</td><td class="l-post">1st at state</td></tr>
             <tr><td class="l-wt">220</td><td class="l-name">Robert Akropovic</td><td>10th</td><td class="l-rec">6-5</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">285</td><td class="l-name">Brett Paulson</td><td>11th</td><td class="l-rec">31-11</td><td class="l-post"></td></tr>
             <tr><td class="l-wt">220</td><td class="l-name">Noah Ryan</td><td>12th</td><td class="l-rec">43-1</td><td class="l-post">Section 1st</td></tr>
@@ -128,5 +126,19 @@
     <p class="copy">&copy; 2026 Kasson-Mantorville KoMet Wrestling</p>
   </footer>
 
+
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body>
 </html>

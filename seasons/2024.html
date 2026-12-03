@@ -14,12 +14,17 @@
 
   <header class="masthead">
     <a class="brand" href="../index.html"><img src="../assets/komets-logo-ondark.png" alt="Kasson-Mantorville KoMets"><span>Wrestling</span></a>
-    <nav>
-      <a href="../index.html#history">All seasons</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button>
+    <nav id="site-nav" aria-label="Main">
       <a href="../index.html#schedule">Schedule</a>
+      <a href="../youth.html">Youth</a>
+      <a href="../index.html#records">History</a>
+      <a href="../index.html#champions">Champions</a>
+      <a href="../newsletter-dec2026.html">Newsletter</a>
+      <a href="../index.html#coaches">Coaches</a>
       <a href="../index.html#alumni">Alumni</a>
+      <a class="nav-cta" href="../index.html#support">Support</a>
     </nav>
-    <a class="btn btn-small" href="../index.html#alumni">Stay in the loop</a>
   </header>
 
   <main>
@@ -40,6 +45,11 @@
       <p class='team-note'>State Team Runner-up</p>
     </section>
 
+    <figure class="season-photo">
+      <img src="../assets/seasons/2024/20.png" alt="2023-24 KoMet Wrestling" loading="eager">
+      <figcaption>2023-24 &middot; from the program archive</figcaption>
+    </figure>
+
     <section class="season-lineup">
       <div class="section-head">
         <h2>Roster</h2>
@@ -48,25 +58,7 @@
         <table class="lineup">
           <thead><tr><th>Wt</th><th>Wrestler</th><th>Grade</th><th>Record</th><th>State</th></tr></thead>
           <tbody>
-            <tr><td class="l-wt">107</td><td class="l-name">Rex Ayshford</td><td>7th</td><td class="l-rec">35-13</td><td class="l-post">Section 1st</td></tr>
-            <tr><td class="l-wt">107</td><td class="l-name">Zeke Ranvek</td><td>7th</td><td class="l-rec">6-1</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">114</td><td class="l-name">Kalin Anderson</td><td>9th</td><td class="l-rec">24-21</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">121</td><td class="l-name">Spencer Myers</td><td>8th</td><td class="l-rec">21-21</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">127</td><td class="l-name">Keymoni Bent</td><td>8th</td><td class="l-rec">20-24</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">133</td><td class="l-name">Aiden Friedrich</td><td>11th</td><td class="l-rec">28-18</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">139</td><td class="l-name">Owen Friedrich</td><td>11th</td><td class="l-rec">43-12</td><td class="l-post">5th at state</td></tr>
-            <tr><td class="l-wt">145</td><td class="l-name">Jonah Coleman</td><td>10th</td><td class="l-rec">36-10</td><td class="l-post">5th at state</td></tr>
-            <tr><td class="l-wt">145</td><td class="l-name">Kaylub White</td><td>10th</td><td class="l-rec">11-5</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">152</td><td class="l-name">Joseph Kennedy</td><td>12th</td><td class="l-rec">34-9</td><td class="l-post">3rd at state</td></tr>
-            <tr><td class="l-wt">160</td><td class="l-name">Luke Swanson</td><td>12th</td><td class="l-rec">43-8</td><td class="l-post">2nd at state</td></tr>
-            <tr><td class="l-wt">172</td><td class="l-name">Dominic Mann</td><td>12th</td><td class="l-rec">45-5</td><td class="l-post">2nd at state</td></tr>
-            <tr><td class="l-wt">172</td><td class="l-name">Destan Skelly</td><td>10th</td><td class="l-rec">32-20</td><td class="l-post">Wrestled for GRAND RAPIDS (172AA). Did not place a</td></tr>
-            <tr><td class="l-wt">189</td><td class="l-name">Owen Nelson</td><td>11th</td><td class="l-rec">28-12</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">189</td><td class="l-name">Parker Richards</td><td>9th</td><td class="l-rec">6-9</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">215</td><td class="l-name">Jacob Duitsman</td><td>11th</td><td class="l-rec">29-18</td><td class="l-post">5th at state</td></tr>
-            <tr><td class="l-wt">215</td><td class="l-name">Griffin Grover</td><td>10th</td><td class="l-rec">4-4</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">285</td><td class="l-name">Kasson Wynia</td><td>10th</td><td class="l-rec">31-14</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">285</td><td class="l-name">Broc Vaughan</td><td>10th</td><td class="l-rec">5-2</td><td class="l-post"></td></tr>
+            <tr><td class="l-wt">107</td><td class="l-name">Rex Ayshford</td><td>7th</td><td class="l-rec">35-13</td><td class="l-post">Section 1st</td></tr><tr><td class="l-wt">107</td><td class="l-name">Zeke Ranvek</td><td>7th</td><td class="l-rec">6-1</td><td class="l-post"></td></tr><tr><td class="l-wt">114</td><td class="l-name">Kalin Anderson</td><td>9th</td><td class="l-rec">24-21</td><td class="l-post"></td></tr><tr><td class="l-wt">121</td><td class="l-name">Spencer Myers</td><td>8th</td><td class="l-rec">21-21</td><td class="l-post"></td></tr><tr><td class="l-wt">127</td><td class="l-name">Keymoni Bent</td><td>8th</td><td class="l-rec">20-24</td><td class="l-post"></td></tr><tr><td class="l-wt">133</td><td class="l-name">Aiden Friedrich</td><td>11th</td><td class="l-rec">28-18</td><td class="l-post"></td></tr><tr><td class="l-wt">139</td><td class="l-name">Owen Friedrich</td><td>11th</td><td class="l-rec">43-12</td><td class="l-post">5th at state</td></tr><tr><td class="l-wt">145</td><td class="l-name">Jonah Coleman</td><td>10th</td><td class="l-rec">36-10</td><td class="l-post">5th at state</td></tr><tr><td class="l-wt">145</td><td class="l-name">Kaylub White</td><td>10th</td><td class="l-rec">11-5</td><td class="l-post"></td></tr><tr><td class="l-wt">152</td><td class="l-name">Joseph Kennedy</td><td>12th</td><td class="l-rec">34-9</td><td class="l-post">3rd at state</td></tr><tr><td class="l-wt">160</td><td class="l-name">Luke Swanson</td><td>12th</td><td class="l-rec">43-8</td><td class="l-post">2nd at state</td></tr><tr><td class="l-wt">172</td><td class="l-name">Dominic Mann</td><td>12th</td><td class="l-rec">45-5</td><td class="l-post">2nd at state</td></tr><tr><td class="l-wt">172</td><td class="l-name">Destan Skelly</td><td>10th</td><td class="l-rec">32-20</td><td class="l-post">Wrestled for GRAND RAPIDS (172AA). Did not place a</td></tr><tr><td class="l-wt">189</td><td class="l-name">Owen Nelson</td><td>11th</td><td class="l-rec">28-12</td><td class="l-post"></td></tr><tr><td class="l-wt">189</td><td class="l-name">Parker Richards</td><td>9th</td><td class="l-rec">6-9</td><td class="l-post"></td></tr><tr><td class="l-wt">215</td><td class="l-name">Jacob Duitsman</td><td>11th</td><td class="l-rec">29-18</td><td class="l-post">5th at state</td></tr><tr><td class="l-wt">215</td><td class="l-name">Griffin Grover</td><td>10th</td><td class="l-rec">4-4</td><td class="l-post"></td></tr><tr><td class="l-wt">285</td><td class="l-name">Kasson Wynia</td><td>10th</td><td class="l-rec">31-14</td><td class="l-post"></td></tr><tr><td class="l-wt">285</td><td class="l-name">Broc Vaughan</td><td>10th</td><td class="l-rec">5-2</td><td class="l-post"></td></tr>
 </tbody>
         </table>
       </div>
@@ -99,13 +91,38 @@
     </section>
 
 
-    <section class="season-photos">
-      <div class="photos-empty">
-        <p class="eyebrow">Photos</p>
-        <h2>Got pictures from 2023-24?</h2>
-        <p>Team photos, tournament shots, newspaper clippings. Send them in and they go on this page.</p>
-        <a class="btn btn-light" href="../index.html#alumni">Send us photos</a>
-      </div>
+    <section class="season-yearbook">
+      <details>
+        <summary>
+          <div class="yearbook-cover"><img src="../assets/seasons/2024/21.png" alt="2023-24 Yearbook Cover"></div>
+          <div class="yearbook-info">
+            <h2>2023-24 Yearbook</h2>
+            <p>19 photos from the season</p>
+            <span class="yearbook-toggle"><span class="toggle-show">View photos &darr;</span><span class="toggle-hide">Hide photos &uarr;</span></span>
+          </div>
+        </summary>
+        <div class="gallery-grid">
+          <a href="../assets/seasons/2024/01.jpg" target="_blank"><img src="../assets/seasons/2024/01.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/02.jpg" target="_blank"><img src="../assets/seasons/2024/02.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/03.jpg" target="_blank"><img src="../assets/seasons/2024/03.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/04.jpg" target="_blank"><img src="../assets/seasons/2024/04.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/05.jpg" target="_blank"><img src="../assets/seasons/2024/05.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/06.jpg" target="_blank"><img src="../assets/seasons/2024/06.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/07.jpg" target="_blank"><img src="../assets/seasons/2024/07.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/08.jpg" target="_blank"><img src="../assets/seasons/2024/08.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/09.jpg" target="_blank"><img src="../assets/seasons/2024/09.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/10.jpg" target="_blank"><img src="../assets/seasons/2024/10.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/11.jpg" target="_blank"><img src="../assets/seasons/2024/11.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/12.jpg" target="_blank"><img src="../assets/seasons/2024/12.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/13.jpg" target="_blank"><img src="../assets/seasons/2024/13.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/14.jpg" target="_blank"><img src="../assets/seasons/2024/14.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/15.jpg" target="_blank"><img src="../assets/seasons/2024/15.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/16.jpg" target="_blank"><img src="../assets/seasons/2024/16.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/17.jpg" target="_blank"><img src="../assets/seasons/2024/17.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/18.jpg" target="_blank"><img src="../assets/seasons/2024/18.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+          <a href="../assets/seasons/2024/19.jpg" target="_blank"><img src="../assets/seasons/2024/19.jpg" alt="2023-24 archive photo" loading="lazy"></a>
+        </div>
+      </details>
     </section>
 
     <nav class="season-nav">
@@ -118,5 +135,6 @@
     <p class="copy">&copy; 2026 Kasson-Mantorville KoMet Wrestling</p>
   </footer>
 
+  <script src="../site.js"></script>
 </body>
 </html>

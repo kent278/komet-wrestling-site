@@ -13,73 +13,196 @@
   <meta property="og:description" content="One room since 1956. Schedule, history, alumni and how to back the program.">
   <meta property="og:type" content="website">
 
-  <style>
-    .bracket-link {
-      display: inline-block;
-      font-size: 0.75em;
-      padding: 2px 8px;
-      margin: 2px 2px;
-      background: rgba(255,255,255,0.1);
-      border: 1px solid rgba(255,255,255,0.3);
-      border-radius: 4px;
-      color: #ffd700;
-      text-decoration: none;
-      transition: background 0.2s;
-    }
-    .bracket-link:hover {
-      background: rgba(255,215,0,0.2);
-    }
-  </style>
 </head>
 <body>
 
   <header class="masthead">
-    <a class="brand" href="#top"><img src="assets/komets-logo-ondark.png" alt="Kasson-Mantorville KoMets"><span>Wrestling</span></a>
-    <nav>
+    <a class="brand" href="index.html"><img src="assets/komets-logo-ondark.png" alt="Kasson-Mantorville KoMets"><span>Wrestling</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button>
+    <nav id="site-nav" aria-label="Main">
       <a href="#schedule">Schedule</a>
+      <a href="youth.html">Youth</a>
+      <a href="#records">History</a>
       <a href="#champions">Champions</a>
-      <a href="#records">Records</a>
-      <a href="#history">History</a>
+      <a href="newsletter-dec2026.html">Newsletter</a>
+      <a href="girls.html">Girls</a>
+      <a href="#coaches">Coaches</a>
       <a href="#alumni">Alumni</a>
-      <a href="#support">Support</a>
+      <a class="nav-cta" href="#support">Support</a>
     </nav>
-    <a class="btn btn-small" href="#join">Stay in the loop</a>
   </header>
 
   <main id="top">
 
-    <section class="hero">
-      <p class="sp-eyebrow">Kasson-Mantorville &middot; Since 1956</p>
-      <img class="sp-logo" src="assets/komets-logo-ondark.png" alt="Kasson-Mantorville KoMets">
-      <h1 class="sp-title">KoMet Wrestling <em>One room.</em> Seventy years.</h1>
-      <p class="sp-sub">From the first youth practice to the state title mat to the college room. Four state team titles, eighteen individual champions, and every wrestler since 1956 still part of it.</p>
-      <div class="sp-ctas"><a class="btn" href="#join">Join the alumni network</a><a class="btn btn-ghost" href="#support">Back the program</a></div>
+    <section class="km-hero">
+      <div class="km-hero-grid">
+        <div>
+          <img class="km-hero-logo" src="assets/komets-logo-ondark.png" alt="Kasson-Mantorville KoMets">
+          <p class="kicker">Kasson-Mantorville KoMet Wrestling &middot; Since 1956</p>
+          <h1>Seventy years. <em>One room.</em></h1>
+          <p class="lede">From the first youth practice to the state title mat to the college room. Four state team titles, eighteen individual champions, and every wrestler since 1956 still part of it.</p>
+          <div class="km-ctas"><a class="btn btn-accent" href="#schedule">2026-27 schedule</a><a class="btn btn-ghost" href="youth.html">Youth wrestling</a><a class="btn btn-ghost" href="#history">Find your name</a></div>
+        </div>
+        <div class="hero-sidebar">
+          <aside class="next-card" aria-label="Next up">
+            <h2><span class="eb">Varsity</span>Next up</h2>
+            <ol id="next-up"></ol>
+            <a class="more" href="#schedule">Full schedule &rarr;</a>
+          </aside>
+          <div class="hero-highlights" aria-label="Highlights">
+            <div class="hero-hl-slide active">
+              <a href="#schedule" class="hero-hl-card">
+                <span class="hero-hl-tag">Save the date</span>
+                <h3>2013 Team Reunion</h3>
+                <p>Saturday, January 23. We're honoring K-M's first state championship team during the St. Michael dual.</p>
+                <span class="hero-hl-link">See the schedule &rarr;</span>
+              </a>
+            </div>
+            <div class="hero-hl-slide">
+              <a href="newsletter-dec2026.html" class="hero-hl-card">
+                <span class="hero-hl-tag">Newsletter &middot; December 2026</span>
+                <h3>Offseason recap</h3>
+                <p>Fargo All-Americans, a preseason national champion, and the season outlook.</p>
+                <span class="hero-hl-link">Read the newsletter &rarr;</span>
+              </a>
+            </div>
+            <div class="hero-hl-slide">
+              <a href="https://theguillotine.com/2026/11/the-guillotine-high-school-rankings-class-aa-november-25-2026/" target="_blank" class="hero-hl-card">
+                <span class="hero-hl-tag">The Guillotine &middot; Preseason Rankings</span>
+                <h3>#2 in Class AA</h3>
+                <p>8 ranked wrestlers. Haakinson, Ayshford &amp; Richards all #1 at their weight. Lindquist #3, Skelly #2.</p>
+                <span class="hero-hl-link">See the full rankings &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="km-numbers">
+        <div><b>4</b><span>State team titles</span></div>
+        <div><b>18</b><span>Individual state champions</span></div>
+        <div><b>70<small>yrs</small></b><span>Of KoMet wrestling</span></div>
+      </div>
     </section>
 
-    <section class="sp-programs"><div class="sp-head"><p class="sp-eyebrow">The KoMet path</p><h2>Every level, one room</h2></div><div class="sp-cards">
-      <article><span class="step">01</span><h3>Youth</h3><p>Where every KoMet starts. Parent-run, coach-led, open to every kid in town.</p></article>
-      <article><span class="step">02</span><h3>High School</h3><p>Varsity and JV. Duals, tournaments, and a room that pushes everyone in it.</p></article>
-      <article><span class="step">03</span><h3>Next Level</h3><p>Spring, summer and fall competition that puts wrestlers in front of college coaches.</p></article>
-      <article><span class="step">04</span><h3>Alumni</h3><p>Seventy years of wrestlers. Stay connected and stay part of the room.</p></article>
-    </div></section>
-
-    <section class="sp-numbers">
-      <div><b>4</b><span>State team titles</span></div>
-      <div><b>18</b><span>Individual state champions</span></div>
-      <div><b>97</b><span>Straight dual wins</span></div>
-      <div><b>70<small>yrs</small></b><span>Of KoMet wrestling</span></div>
+    <section class="km-start">
+      <div class="km-start-head">
+        <h2><span class="eb">Start here</span>This season</h2>
+        <p>Registration for the youth program, the first monthly newsletter, and stories from the program's old news page.</p>
+      </div>
+      <div class="km-tiles">
+        <a href="youth.html"><div><span class="t-eb">PreK to 6th grade &middot; 2026-27</span><h3>Youth wrestling</h3><p>Practice started November 30. Register, read the handbook, see the youth dates and the new-parent FAQ.</p></div><span class="t-go">Youth page</span></a>
+        <a href="newsletter-dec2026.html"><div><span class="t-eb">Newsletter &middot; December 2026</span><h3>Offseason recap</h3><p>Fargo All-Americans, a preseason national champion, the season outlook and the 2013 team reunion.</p></div><span class="t-go">Read the newsletter</span></a>
+        <a href="news.html"><div><span class="t-eb">News archive</span><h3>From the record</h3><p>Stories saved from the program's old website: state titles, Hall of Fame news and KoMets in college.</p></div><span class="t-go">Read the stories</span></a>
+      </div>
     </section>
+
+    <!-- SCHEDULE + FACEBOOK FEED side by side -->
+    <div class="schedule-social-row">
+    <section id="schedule" class="schedule">
+      <div class="section-head">
+        <h2><span class="eb">2026-27 season</span>Schedule</h2>
+        <p class="note">2026-27 season. All times Central.</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" data-tab="varsity">Varsity</button>
+        <button role="tab" aria-selected="false" data-tab="jv">JV</button>
+        <button role="tab" aria-selected="false" data-tab="jh">Junior High</button>
+      </div>
+      <div class="panel" data-panel="varsity">
+        <ul class="events">
+          <li data-date="2026-12-05"><div class="when"><time>Dec 05</time><span>Sat &middot; 9:00 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">STMA Invite</span></div><span class="where">St. Michael-Albertville HS</span><span class="kind">Tournament</span></li>
+          <li data-date="2026-12-10"><div class="when"><time>Dec 10</time><span>Thu &middot; 7:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Lake City</span></div><span class="where">Lake City</span><span class="kind">Dual</span></li>
+          <li data-date="2026-12-11"><div class="when"><time>Dec 11</time><span>Fri &middot; 7:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Chatfield</span></div><span class="where">K-M High School</span><span class="kind">Dual</span></li>
+          <li data-date="2026-12-18"><div class="when"><time>Dec 18</time><span>Fri &middot; 12:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Minnesota Christmas Tourney (day 1)</span></div><span class="where">Mayo Civic Center, Rochester</span><span class="kind">Tournament</span></li>
+          <li data-date="2026-12-19"><div class="when"><time>Dec 19</time><span>Sat &middot; 10:00 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Minnesota Christmas Tourney (day 2)</span></div><span class="where">Mayo Civic Center, Rochester</span><span class="kind">Tournament</span></li>
+          <li data-date="2027-01-02"><div class="when"><time>Jan 02</time><span>Sat &middot; 12:30 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Bloomington Kennedy</span></div><span class="where">Worthington HS</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-02"><div class="when"><time>Jan 02</time><span>Sat &middot; 2:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Worthington</span></div><span class="where">Worthington HS</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-08"><div class="when"><time>Jan 08</time><span>Fri &middot; 5:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Cheesehead Invitational (day 1)</span></div><span class="where">Kaukauna HS, Wisconsin</span><span class="kind">Tournament</span></li>
+          <li data-date="2027-01-09"><div class="when"><time>Jan 09</time><span>Sat &middot; 8:30 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Cheesehead Invitational (day 2)</span></div><span class="where">Kaukauna HS, Wisconsin</span><span class="kind">Tournament</span></li>
+          <li data-date="2027-01-14"><div class="when"><time>Jan 14</time><span>Thu &middot; 6:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Stewartville</span></div><span class="where">Stewartville HS</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-16"><div class="when"><time>Jan 16</time><span>Sat &middot; 9:00 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Osage Duals</span></div><span class="where">Osage HS</span><span class="kind">Tournament</span></li>
+          <li data-date="2027-01-21"><div class="when"><time>Jan 21</time><span>Thu &middot; 6:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Byron</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-21"><div class="when"><time>Jan 21</time><span>Thu &middot; 8:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Goodhue</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-22"><div class="when"><time>Jan 22</time><span>Fri &middot; 7:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Stillwater</span></div><span class="where">Stillwater Middle School</span><span class="kind">Dual</span></li>
+          <li class="feature" data-date="2027-01-23"><div class="when"><time>Jan 23</time><span>Sat &middot; 12:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">St. Michael-Albertville: honoring the 2013 team</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Alumni night</span></li>
+          <li data-date="2027-01-29"><div class="when"><time>Jan 29</time><span>Fri &middot; 7:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Zumbrota-Mazeppa</span></div><span class="where">Mazeppa Elementary</span><span class="kind">Dual</span></li>
+          <li data-date="2027-02-04"><div class="when"><time>Feb 04</time><span>Thu &middot; 7:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Pine Island</span></div><span class="where">Pine Island</span><span class="kind">Dual</span></li>
+          <li data-date="2027-02-11"><div class="when"><time>Feb 11</time><span>Thu &middot; 5:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Cannon Falls</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Dual</span></li>
+          <li data-date="2027-02-11"><div class="when"><time>Feb 11</time><span>Thu &middot; 7:45 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Plainview-Elgin-Millville</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Dual</span></li>
+          <li data-date="2027-02-18"><div class="when"><time>Feb 18</time><span>Thu &middot; 7:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Section 1AA Team Quarterfinal</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Postseason</span></li>
+          <li data-date="2027-02-20"><div class="when"><time>Feb 20</time><span>Sat &middot; 11:00 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Section 1AA Team Semifinal and Final</span></div><span class="where">Mayo Civic Center, Rochester</span><span class="kind">Postseason</span></li>
+          <li data-date="2027-02-26"><div class="when"><time>Feb 26</time><span>Fri &middot; 2:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Section 1AA Individual Tournament (day 1)</span></div><span class="where">Mayo Civic Center, Rochester</span><span class="kind">Postseason</span></li>
+          <li data-date="2027-02-27"><div class="when"><time>Feb 27</time><span>Sat &middot; 10:00 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Section 1AA Individual Tournament (day 2)</span></div><span class="where">Mayo Civic Center, Rochester</span><span class="kind">Postseason</span></li>
+        </ul>
+      </div>
+      <div class="panel" data-panel="jv" hidden>
+        <ul class="events">
+          <li data-date="2026-12-05"><div class="when"><time>Dec 05</time><span>Sat &middot; 9:00 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">STMA Invite</span></div><span class="where">St. Michael-Albertville HS</span><span class="kind">Tournament</span></li>
+          <li data-date="2026-12-10"><div class="when"><time>Dec 10</time><span>Thu &middot; 6:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Lake City</span></div><span class="where">Lake City</span><span class="kind">Dual</span></li>
+          <li data-date="2026-12-11"><div class="when"><time>Dec 11</time><span>Fri &middot; 5:30 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Chatfield</span></div><span class="where">K-M High School</span><span class="kind">Dual</span></li>
+          <li data-date="2026-12-12"><div class="when"><time>Dec 12</time><span>Sat &middot; 8:00 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Chatfield JV Tournament</span></div><span class="where">Chatfield HS</span><span class="kind">Tournament</span></li>
+          <li data-date="2026-12-17"><div class="when"><time>Dec 17</time><span>Thu &middot; 5:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Triangular at Hastings</span></div><span class="where">Hastings HS</span><span class="kind">Dual</span></li>
+          <li data-date="2026-12-19"><div class="when"><time>Dec 19</time><span>Sat &middot; 9:00 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Caledonia JV Tournament</span></div><span class="where">Caledonia HS</span><span class="kind">Tournament</span></li>
+          <li data-date="2027-01-02"><div class="when"><time>Jan 02</time><span>Sat &middot; 12:30 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Bloomington Kennedy</span></div><span class="where">Worthington HS</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-02"><div class="when"><time>Jan 02</time><span>Sat &middot; 2:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Worthington</span></div><span class="where">Worthington HS</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-21"><div class="when"><time>Jan 21</time><span>Thu &middot; 6:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Byron</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-21"><div class="when"><time>Jan 21</time><span>Thu &middot; 8:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Goodhue</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-22"><div class="when"><time>Jan 22</time><span>Fri &middot; 5:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Stillwater</span></div><span class="where">Stillwater Middle School</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-23"><div class="when"><time>Jan 23</time><span>Sat &middot; 12:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">St. Michael-Albertville</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Dual</span></li>
+          <li data-date="2027-01-29"><div class="when"><time>Jan 29</time><span>Fri &middot; 6:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Zumbrota-Mazeppa</span></div><span class="where">Mazeppa Elementary</span><span class="kind">Dual</span></li>
+          <li data-date="2027-02-04"><div class="when"><time>Feb 04</time><span>Thu &middot; 6:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">Pine Island</span></div><span class="where">Pine Island</span><span class="kind">Dual</span></li>
+          <li data-date="2027-02-11"><div class="when"><time>Feb 11</time><span>Thu &middot; 5:00 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Cannon Falls</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Dual</span></li>
+          <li data-date="2027-02-11"><div class="when"><time>Feb 11</time><span>Thu &middot; 7:45 PM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">Plainview-Elgin-Millville</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Dual</span></li>
+          <li data-date="2027-02-13"><div class="when"><time>Feb 13</time><span>Sat &middot; 9:00 AM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">JV HVL Championship</span></div><span class="where">K120 Alerus Arena</span><span class="kind">Tournament</span></li>
+        </ul>
+      </div>
+      <div class="panel" data-panel="jh" hidden>
+        <ul class="events">
+          <li data-date="2026-12-14"><div class="when"><time>Dec 14</time><span>Mon &middot; 5:00 PM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">JCC C-Squad Jamboree</span></div><span class="where">Jackson County Central HS</span><span class="kind">Tournament</span></li>
+          <li data-date="2027-01-30"><div class="when"><time>Jan 30</time><span>Sat &middot; 9:00 AM</span></div><div class="what"><span class="ha ha-home">Home</span><span class="opp">9th Grade State Qualifier</span></div><span class="where">K-M Middle School Gym</span><span class="kind">Postseason</span></li>
+          <li data-date="2027-02-06"><div class="when"><time>Feb 06</time><span>Sat &middot; 9:00 AM</span></div><div class="what"><span class="ha ha-away">Away</span><span class="opp">9th Grade State</span></div><span class="where">Champlin Park HS</span><span class="kind">State</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <aside id="social" class="social-sidebar">
+      <h3><span class="eb">Follow us</span>Latest from Facebook</h3>
+      <div id="fb-root"></div>
+      <div class="fb-page" data-href="https://www.facebook.com/kmwrestling/" data-tabs="timeline" data-width="400" data-height="600" data-small-header="true" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="false">
+        <blockquote cite="https://www.facebook.com/kmwrestling/" class="fb-xfbml-parse-ignore">
+          <a href="https://www.facebook.com/kmwrestling/">Kasson-Mantorville Wrestling</a>
+        </blockquote>
+      </div>
+      <a href="https://www.facebook.com/kmwrestling/" target="_blank" class="fb-follow-link">Follow on Facebook &rarr;</a>
+
+      <div class="x-profile-card">
+        <div class="x-profile-head">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </div>
+        <h4 class="x-profile-name">KOMETS WRESTLING</h4>
+        <p class="x-profile-handle">@kometwrestling</p>
+        <p class="x-profile-bio">Home of Kasson-Mantorville Wrestling #GoKoMets &middot; 4X State Champions</p>
+        <div class="x-profile-stats">
+          <span><b>118</b> Following</span>
+          <span><b>1,503</b> Followers</span>
+        </div>
+        <a href="https://x.com/kometwrestling" target="_blank" class="x-follow-btn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="#fff"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          Follow on X
+        </a>
+      </div>
+    </aside>
+    </div>
 
     <!-- RECORD BOARD -->
     <section id="records" class="records">
       <div class="section-head">
-        <h2>Record board</h2>
+        <h2><span class="eb">Since 1956</span>Record board</h2>
         <p class="note">Career records from head coach Ryan Hill's official stat books. 22 consecutive years bracket-verified (2005-2026).</p>
       </div>
       <div class="team-strip">
         <div><b>4</b><span>State team titles</span></div>
         <div><b>3</b><span>State runner-up finishes</span></div>
-        <div><b>97</b><span>Straight dual wins, ended 2019</span></div>
         <div><b>18</b><span>Individual state champions</span></div>
       </div>
       <div class="boards">
@@ -110,7 +233,7 @@
             <li><span>Keaten Schorr</span><b>2</b></li>
             <li><span>Nate Thomas</span><b>2</b></li>
             <li><span>Coltan Laganiere</span><b>2</b></li>
-            <li><span>Carlos Ruffo</span><b>2</b></li>
+            <li><span>Parker Richards</span><b>1</b></li>
           </ol>
         </div>
         <div class="board">
@@ -123,9 +246,9 @@
             <li><span>Nate Thomas</span><b>90%</b></li>
             <li><span>Chad Morrow</span><b>87%</b></li>
             <li><span>Garrett Garness</span><b>86%</b></li>
-            <li><span>Coltan Laganiere</span><b>82%</b></li>
-            <li><span>Cole Glazier</span><b>85%</b></li>
             <li><span>Keaten Schorr</span><b>86%</b></li>
+            <li><span>Cole Glazier</span><b>85%</b></li>
+            <li><span>Coltan Laganiere</span><b>82%</b></li>
           </ol>
         </div>
       </div>
@@ -139,27 +262,27 @@
     <!-- INDIVIDUAL STATE CHAMPIONS -->
     <section id="champions" class="champions">
       <div class="section-head">
-        <h2>Individual state champions</h2>
+        <h2><span class="eb">The podium</span>Individual state champions</h2>
         <p class="note">Every KoMet who has stood on top of the podium. Records verified from bracket PDFs.</p>
       </div>
       <ol class="champ-list">
-        <li><span class="c-yrs">1997</span><span class="c-name">Chad Morrow</span><span class="c-line">State Champion at 119 (1997). 129-20. K-M's first state wrestling champion. <a class="bracket-link" href="assets/champ-display/1997-Morrow.jpg" target="_blank">View bracket</a></span></li>
-        <li><span class="c-yrs">2002</span><span class="c-name">Jason Rhoten</span><span class="c-line">State Champion (2002). 164-28. NWCA HOF, MSU Athletics HOF. <a class="bracket-link" href="assets/champ-display/2002-Rhoten.jpg" target="_blank">View bracket</a></span></li>
-        <li><span class="c-yrs">2005</span><span class="c-name">Colby Alberts</span><span class="c-line">State Champion at 152 (2005). 145-50. Won final by fall in :55. <a class="bracket-link" href="assets/champ-display/2005-Alberts.jpg" target="_blank">View bracket</a></span></li>
-        <li><span class="c-yrs">2005</span><span class="c-name">Kyle Bailey</span><span class="c-line">State Champion at 275 (2005). 111-51. <a class="bracket-link" href="assets/champ-display/2005-Bailey.jpg" target="_blank">View bracket</a></span></li>
-        <li><span class="c-yrs">2007</span><span class="c-name">Garrett Garness</span><span class="c-line">State Champion at 103 (2007). Four-time state placer. 221-35. Won title as 8th grader. <a class="bracket-link" href="assets/champ-display/2007-Garness.jpg" target="_blank">View bracket</a></span></li>
-        <li><span class="c-yrs">2010, 2013</span><span class="c-name">Nate Thomas</span><span class="c-line">Two-time State Champion. 138-16. Won first title as 9th grader. <a class="bracket-link" href="assets/champ-display/2010-Thomas.jpg" target="_blank">2010</a> <a class="bracket-link" href="assets/champ-display/2013-Thomas.jpg" target="_blank">2013</a></span></li>
-        <li><span class="c-yrs">2011, 2012</span><span class="c-name">Broc Berge</span><span class="c-line">Two-time State Champion. 199-49. <a class="bracket-link" href="assets/champ-display/2011-BrocBerge.jpg" target="_blank">2011</a> <a class="bracket-link" href="assets/champ-display/2012-BrocBerge.jpg" target="_blank">2012</a></span></li>
-        <li><span class="c-yrs">2012, 2013</span><span class="c-name">Coltan Laganiere</span><span class="c-line">Two-time State Champion. 173-39. <a class="bracket-link" href="assets/champ-display/2012-BrocBerge.jpg" target="_blank">2012</a> <a class="bracket-link" href="assets/champ-display/2013-Laganiere.jpg" target="_blank">2013</a></span></li>
-        <li><span class="c-yrs">2012, 2014, 2015, 2017</span><span class="c-name">Brady Berge</span><span class="c-line">Four-time State Champion. 282-5. Won first title as 7th grader. K-M's all-time wins leader. Penn State. <a class="bracket-link" href="assets/champ-display/2012-BradyBerge.jpg" target="_blank">2012</a> <a class="bracket-link" href="assets/champ-display/2014-BradyBerge.jpg" target="_blank">2014</a> <a class="bracket-link" href="assets/champ-display/2015-BradyBerge.jpg" target="_blank">2015</a> <a class="bracket-link" href="assets/brackets/2017-all.pdf" target="_blank">2017</a></span></li>
-        <li><span class="c-yrs">2013, 2014</span><span class="c-name">Sam Stoll</span><span class="c-line">Two-time State Champion at 285. 206-23. Junior World medalist. Iowa. <a class="bracket-link" href="assets/champ-display/2013-Stoll.jpg" target="_blank">2013</a> <a class="bracket-link" href="assets/champ-display/2014-Stoll.jpg" target="_blank">2014</a></span></li>
-        <li><span class="c-yrs">2015, 2017</span><span class="c-name">Keaten Schorr</span><span class="c-line">Two-time State Champion. Four-time placer. 175-29. Augustana. <a class="bracket-link" href="assets/champ-display/2015-Schorr.jpg" target="_blank">2015</a> <a class="bracket-link" href="assets/brackets/2017-all.pdf" target="_blank">2017</a> <a class="bracket-link" href="assets/brackets/2018-all.pdf" target="_blank">2018</a> <a class="bracket-link" href="assets/brackets/2019-all.pdf" target="_blank">2019</a> <a class="bracket-link" href="assets/brackets/2020-all.pdf" target="_blank">2020</a></span></li>
-        <li><span class="c-yrs">2016</span><span class="c-name">Aaron Berge</span><span class="c-line">State Champion at 182 (2016). 144-52. <a class="bracket-link" href="assets/brackets/2016-all.pdf" target="_blank">View bracket</a></span></li>
-        <li><span class="c-yrs">2016, 2017</span><span class="c-name">Noah Ryan</span><span class="c-line">Two-time State Champion. 151-37. Founded Legacy Wrestling Academy. 3x DII All-American at SCSU. <a class="bracket-link" href="assets/brackets/2016-all.pdf" target="_blank">2016</a> <a class="bracket-link" href="assets/brackets/2017-all.pdf" target="_blank">2017</a></span></li>
-        <li><span class="c-yrs">2017, 2018, 2019, 2020</span><span class="c-name">Patrick Kennedy</span><span class="c-line">Four-time State Champion. 223-20. Won first title as 9th grader. 2x NCAA All-American at Iowa. <a class="bracket-link" href="assets/brackets/2017-all.pdf" target="_blank">2017</a> <a class="bracket-link" href="assets/brackets/2018-all.pdf" target="_blank">2018</a> <a class="bracket-link" href="assets/brackets/2019-all.pdf" target="_blank">2019</a> <a class="bracket-link" href="assets/brackets/2020-all.pdf" target="_blank">2020</a></span></li>
-        <li><span class="c-yrs">2018, 2019, 2020, 2021, 2022</span><span class="c-name">Bennett Berge</span><span class="c-line">Five-time State Champion. 241-25. NCAA All-American at South Dakota State. Now at Oklahoma State. <a class="bracket-link" href="assets/brackets/2018-all.pdf" target="_blank">2018</a> <a class="bracket-link" href="assets/brackets/2019-all.pdf" target="_blank">2019</a> <a class="bracket-link" href="assets/brackets/2020-all.pdf" target="_blank">2020</a> <a class="bracket-link" href="assets/brackets/2022-all.pdf" target="_blank">2022</a></span></li>
-        <li><span class="c-yrs">2018, 2019</span><span class="c-name">Carlos Ruffo</span><span class="c-line">Two-time State Champion. 78-13. <a class="bracket-link" href="assets/brackets/2018-all.pdf" target="_blank">2018</a> <a class="bracket-link" href="assets/brackets/2019-all.pdf" target="_blank">2019</a></span></li>
-        <li><span class="c-yrs">2023</span><span class="c-name">Cole Glazier</span><span class="c-line">State Champion at 170 (2023). 219-39. 2x DII All-American at St. Cloud State. Now at MSU Mankato. <a class="bracket-link" href="assets/brackets/2023-all.pdf" target="_blank">View bracket</a></span></li>
+        <li><span class="c-yrs">1997</span><span class="c-name">Chad Morrow</span><span class="c-line">State Champion at 119 (1997). 129-20. K-M's first state wrestling champion. <a class="bracket-link" href="assets/brackets/1997-Morrow-119.pdf" target="_blank">View bracket</a></span></li>
+        <li><span class="c-yrs">2002</span><span class="c-name">Jason Rhoten</span><span class="c-line">State Champion at 140 (2002). 164-28. NWCA HOF, MSU Athletics HOF. <a class="bracket-link" href="assets/brackets/2002-Rhoten-140.pdf" target="_blank">View bracket</a></span></li>
+        <li><span class="c-yrs">2005</span><span class="c-name">Colby Alberts</span><span class="c-line">State Champion at 152 (2005). 145-50. Won final by fall in :55. <a class="bracket-link" href="assets/brackets/2005-Alberts-152.pdf" target="_blank">View bracket</a></span></li>
+        <li><span class="c-yrs">2005</span><span class="c-name">Kyle Bailey</span><span class="c-line">State Champion at 275 (2005). 111-51. <a class="bracket-link" href="assets/brackets/2005-Bailey-275.pdf" target="_blank">View bracket</a></span></li>
+        <li><span class="c-yrs">2007</span><span class="c-name">Garrett Garness</span><span class="c-line">State Champion at 103 (2007). Four-time state placer. 221-35. Won title as 8th grader. <a class="bracket-link" href="assets/brackets/2007-Garness-103.pdf" target="_blank">View bracket</a></span></li>
+        <li><span class="c-yrs">2010, 2013</span><span class="c-name">Nate Thomas</span><span class="c-line">Two-time State Champion. 138-16. Won first title as 9th grader. <a class="bracket-link" href="assets/brackets/2010-Thomas-103.pdf" target="_blank">2010</a> <a class="bracket-link" href="assets/brackets/2013-Thomas-126.pdf" target="_blank">2013</a></span></li>
+        <li><span class="c-yrs">2011, 2012</span><span class="c-name">Broc Berge</span><span class="c-line">Two-time State Champion. 199-49. <a class="bracket-link" href="assets/brackets/2011-BrocBerge-189.pdf" target="_blank">2011</a> <a class="bracket-link" href="assets/brackets/2012-BrocBerge-195.pdf" target="_blank">2012</a></span></li>
+        <li><span class="c-yrs">2012, 2013</span><span class="c-name">Coltan Laganiere</span><span class="c-line">Two-time State Champion. 173-39. <a class="bracket-link" href="assets/brackets/2012-Laganiere-138.pdf" target="_blank">2012</a> <a class="bracket-link" href="assets/brackets/2013-Laganiere-138.pdf" target="_blank">2013</a></span></li>
+        <li><span class="c-yrs">2012, 2014, 2015, 2017</span><span class="c-name">Brady Berge</span><span class="c-line">Four-time State Champion. 282-5. Won first title as 7th grader. K-M's all-time wins leader. Penn State. <a class="bracket-link" href="assets/brackets/2012-BradyBerge-106.pdf" target="_blank">2012</a> <a class="bracket-link" href="assets/brackets/2014-BradyBerge-145.pdf" target="_blank">2014</a> <a class="bracket-link" href="assets/brackets/2015-BradyBerge-152.pdf" target="_blank">2015</a> <a class="bracket-link" href="assets/brackets/2017-BradyBerge-160.pdf" target="_blank">2017</a></span></li>
+        <li><span class="c-yrs">2013, 2014</span><span class="c-name">Sam Stoll</span><span class="c-line">Two-time State Champion at 285. 206-23. Junior World medalist. Iowa. <a class="bracket-link" href="assets/brackets/2013-Stoll-285.pdf" target="_blank">2013</a> <a class="bracket-link" href="assets/brackets/2014-Stoll-285.pdf" target="_blank">2014</a></span></li>
+        <li><span class="c-yrs">2015, 2017</span><span class="c-name">Keaten Schorr</span><span class="c-line">Two-time State Champion. Four-time placer. 175-29. Augustana. <a class="bracket-link" href="assets/brackets/2015-Schorr-113.pdf" target="_blank">2015</a> <a class="bracket-link" href="assets/brackets/2017-Schorr-138.pdf" target="_blank">2017</a></span></li>
+        <li><span class="c-yrs">2016</span><span class="c-name">Aaron Berge</span><span class="c-line">State Champion at 182 (2016). 144-52. <a class="bracket-link" href="assets/brackets/2016-AaronBerge-182.pdf" target="_blank">View bracket</a></span></li>
+        <li><span class="c-yrs">2016, 2017</span><span class="c-name">Noah Ryan</span><span class="c-line">Two-time State Champion. 151-37. Founded Legacy Wrestling Academy. 3x DII All-American at SCSU. <a class="bracket-link" href="assets/brackets/2016-all.pdf" target="_blank">2016</a> <a class="bracket-link" href="assets/brackets/2017-Ryan-220.pdf" target="_blank">2017</a></span></li>
+        <li><span class="c-yrs">2017, 2018, 2019, 2020</span><span class="c-name">Patrick Kennedy</span><span class="c-line">Four-time State Champion. 223-20. Won first title as 9th grader. 2x NCAA All-American at Iowa. <a class="bracket-link" href="assets/brackets/2017-Kennedy-170.pdf" target="_blank">2017</a> <a class="bracket-link" href="assets/brackets/2018-Kennedy-182.pdf" target="_blank">2018</a> <a class="bracket-link" href="assets/brackets/2019-Kennedy-182.pdf" target="_blank">2019</a> <a class="bracket-link" href="assets/brackets/2020-Kennedy-182.pdf" target="_blank">2020</a></span></li>
+        <li><span class="c-yrs">2018, 2019, 2020, 2021, 2022</span><span class="c-name">Bennett Berge</span><span class="c-line">Five-time State Champion. 241-25. NCAA All-American at South Dakota State. Now at Oklahoma State. <a class="bracket-link" href="assets/brackets/2018-BennettBerge-138.pdf" target="_blank">2018</a> <a class="bracket-link" href="assets/brackets/2019-BennettBerge-160.pdf" target="_blank">2019</a> <a class="bracket-link" href="assets/brackets/2020-BennettBerge-170.pdf" target="_blank">2020</a> <a class="bracket-link" href="assets/brackets/2021-BennettBerge-182.pdf" target="_blank">2021</a> <a class="bracket-link" href="assets/brackets/2022-BennettBerge-195.pdf" target="_blank">2022</a></span></li>
+        <li><span class="c-yrs">2019</span><span class="c-name">Carlos Ruffo</span><span class="c-line">State Champion at 145 (2019). 78-13. <a class="bracket-link" href="assets/brackets/2019-Ruffo-145.pdf" target="_blank">View bracket</a></span></li>
+        <li><span class="c-yrs">2023</span><span class="c-name">Cole Glazier</span><span class="c-line">State Champion at 170 (2023). 219-39. 2x DII All-American at St. Cloud State. Now at MSU Mankato. <a class="bracket-link" href="assets/brackets/2023-Glazier-170.pdf" target="_blank">View bracket</a></span></li>
         <li><span class="c-yrs">2026</span><span class="c-name">Parker Richards</span><span class="c-line">State Champion at 189 (2026). Committed to MSU Mankato. <a class="bracket-link" href="assets/brackets/2026-Richards-189.pdf" target="_blank">View bracket</a></span></li>
       </ol>
     </section>
@@ -167,7 +290,7 @@
     <!-- HISTORY: every season since 1956 -->
     <section id="history" class="history">
       <div class="section-head">
-        <h2>Every wrestler since 1956</h2>
+        <h2><span class="eb">Seventy years</span>Every wrestler since 1956</h2>
         <p class="note">1,220 wrestlers across 71 seasons. 22 consecutive years bracket-verified (2005-2026).</p>
       </div>
       <div class="find">
@@ -178,10 +301,42 @@
       <div class="wall" id="season-wall"></div>
     </section>
 
+    <!-- COACHES AND STAFF: from the KoMet Coaching Staff page on kmwrestling.org, Dec 2026 -->
+    <section id="coaches" class="km-staff">
+      <div class="section-head">
+        <h2><span class="eb">The people in the room</span>Coaches and staff</h2>
+        <p class="note">High school coaching staff and program leadership.</p>
+      </div>
+      <div class="staff-cols">
+        <div class="staff-group">
+          <h3>Coaching staff</h3>
+          <ul class="staff-list">
+            <li class="lead"><b>Ryan Hill</b><span class="role">Head Coach</span></li>
+            <li><b>Jamie Heidt</b><span class="role">Assistant Coach</span></li>
+            <li><b>Jared Simon</b><span class="role">Assistant Coach</span></li>
+            <li><b>Jackson Kennedy</b><span class="role">Assistant Coach</span></li>
+            <li><b>Aaron Knutson</b><span class="role">Assistant Coach</span></li>
+            <li><b>Paul Mann</b><span class="role">Assistant Coach</span></li>
+            <li><b>Tanner Paulson</b><span class="role">Assistant Coach</span></li>
+            <li><b>Keaten Schorr</b><span class="role">Assistant Coach</span></li>
+            <li><b>Logan Vaughan</b><span class="role">Assistant Coach</span></li>
+            <li><b>Travis Wiuff</b><span class="role">Strength and Conditioning Coach</span></li>
+          </ul>
+        </div>
+        <div class="staff-group">
+          <h3>Program leadership</h3>
+          <ul class="staff-list">
+            <li class="lead"><b>Brady Berge</b><span class="role">Program Director</span><a href="mailto:info@kometwrestling.com">info@kometwrestling.com</a></li>
+            <li><b>Broc Threinen</b><span class="role">Activities Director</span><a href="mailto:b.threinen@komets.k12.mn.us">b.threinen@komets.k12.mn.us</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     <!-- ALUMNI SIGNUP -->
     <section id="alumni" class="alumni">
       <div class="section-head" id="join">
-        <h2>Stay connected</h2>
+        <h2><span class="eb">Alumni and fans</span>Stay connected</h2>
         <p class="note">Whether you wrestled at K-M or just follow the program, join the network.</p>
       </div>
       <form id="alumni-form" class="join-form">
@@ -194,12 +349,13 @@
         <input type="text" name="years" placeholder="Years at K-M (e.g. 2010-2014)">
         <button type="submit" class="btn">Join</button>
       </form>
+      <p class="join-msg" hidden>Thanks, you're on the list.</p>
     </section>
 
     <!-- SUPPORT -->
     <section id="support" class="support">
       <div class="section-head">
-        <h2>Back the program</h2>
+        <h2><span class="eb">Support</span>Back the program</h2>
         <p class="note">Support K-M wrestling through the booster club.</p>
       </div>
       <div class="tiers">
@@ -210,18 +366,139 @@
       </div>
     </section>
 
+    <!-- SPONSORS -->
+    <section id="sponsors" class="sponsors">
+      <div class="section-head">
+        <h2><span class="eb">Partners</span>Program sponsors</h2>
+        <p class="note">Organizations that support KoMet Wrestling.</p>
+      </div>
+      <div class="sponsor-grid">
+        <a href="https://kratostrained.com/" target="_blank" class="sponsor-card">
+          <div class="sponsor-logo">
+            <svg viewBox="0 0 200 60" width="200" height="60" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="60" rx="4" fill="#1a1d26"/>
+              <text x="100" y="32" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="900" font-size="28" letter-spacing="6" fill="#fff">KRATOS</text>
+              <text x="100" y="50" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="600" font-size="9" letter-spacing="3" fill="#8fa3e8">ATHLETIC CENTER</text>
+            </svg>
+          </div>
+          <div class="sponsor-info">
+            <p>14,000 sq ft strength and conditioning gym in Kasson. Dedicated wrestling mat room, youth training programs, and 24/7 member access. Founded by Albert Brand.</p>
+            <span class="sponsor-tag">The work gets done here.</span>
+          </div>
+          <span class="sponsor-link">kratostrained.com &rarr;</span>
+        </a>
+      </div>
+      <h3 class="minor-sponsors-head">Community Sponsors</h3>
+      <div class="minor-sponsors">
+        <span>5 West &amp; Smoak</span>
+        <span>A&amp;A Electric</span>
+        <span>Alerus</span>
+        <span>Bakkedahl Trucking</span>
+        <span>Beebee Plumbing</span>
+        <span>Bigelow Homes</span>
+        <span>Comet Air</span>
+        <span>Clint Larsen Construction</span>
+        <span>Creative Curb Appeal</span>
+        <span>CTE Business Tracking</span>
+        <span>Culver's</span>
+        <span>Dakota Supply Group</span>
+        <span>Dan Glazier Construction</span>
+        <span>DeCook Excavation</span>
+        <span>Dwell Realty</span>
+        <span>Dynamic Masonry Products</span>
+        <span>Elmore Chiropractic</span>
+        <span>Gransee Construction</span>
+        <span>Harty Mechanical</span>
+        <span>Hawk Farms</span>
+        <span>Hidden Pines</span>
+        <span>HIP</span>
+        <span>Home Proz</span>
+        <span>Houston's</span>
+        <span>Hy-Vee Kasson</span>
+        <span>Ignite Fitness</span>
+        <span>Jack's Bottle Shop</span>
+        <span>Jeremy's Lawn Care</span>
+        <span>Justin Deno Masonry</span>
+        <span>Kath Flooring</span>
+        <span>Kevin Berge Builders</span>
+        <span>KMTelecom</span>
+        <span>Knutson Plumbing</span>
+        <span>Laures Lawn &amp; Landscape</span>
+        <span>LC Trucking</span>
+        <span>Mantorville Saloon</span>
+        <span>Matt &amp; Tammy Kennedy Family</span>
+        <span>MBT Bank</span>
+        <span>McKern</span>
+        <span>McNeilus Storage</span>
+        <span>Mike Molstead Motors</span>
+        <span>MMC Rochester</span>
+        <span>National Fleet Graphics</span>
+        <span>One-80 Woodcare</span>
+        <span>Pat Bigelow Painting</span>
+        <span>Paul &amp; Sue Knutson</span>
+        <span>Pinnacle Wrestling</span>
+        <span>Priority Construction</span>
+        <span>R L Homes</span>
+        <span>Rise PT &amp; Health</span>
+        <span>Ron's Auto Rep</span>
+        <span>State Farm &mdash; Mike Busch</span>
+        <span>Superior Screeners</span>
+        <span>Ted Smith Insurance</span>
+        <span>Thrivent Financial</span>
+        <span>Tonna Mechanical</span>
+        <span>Weiss Realty</span>
+        <span>Zumbro Valley Plumbing</span>
+      </div>
+    </section>
+
+    <section class="km-path">
+      <h2><span class="eb">The KoMet path</span>Every level, one room</h2>
+      <ol>
+        <li><span class="step">01</span><h3>Youth</h3><p>Where every KoMet starts. Parent-run, coach-led, open to every kid in town.</p></li>
+        <li><span class="step">02</span><h3>High School</h3><p>Varsity and JV. Duals, tournaments, and a room that pushes everyone in it.</p></li>
+        <li><span class="step">03</span><h3>Next Level</h3><p>Spring, summer and fall competition that puts wrestlers in front of college coaches.</p></li>
+        <li><span class="step">04</span><h3>Alumni</h3><p>Seventy years of wrestlers. Stay connected and stay part of the room.</p></li>
+      </ol>
+    </section>
+
   </main>
 
-  <footer>
-    <div class="footer-content">
-      <div><strong>Program Director</strong><br>Brady Berge<br>b.berge@komets.k12.mn.us</div>
-      <div><strong>Head Coach</strong><br>Ryan Hill</div>
-      <div><strong>Activities Director</strong><br>Broc Threinen<br>b.threinen@komets.k12.mn.us</div>
+  <footer class="site-foot">
+    <div class="foot-grid">
+      <div><img src="assets/komets-logo-ondark.png" alt="Kasson-Mantorville KoMets"><p class="tag-line">Seventy years.<br>One room.</p></div>
+      <div><h4>Browse</h4><ul>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="youth.html">Youth wrestling</a></li>
+        <li><a href="#records">Records and history</a></li>
+        <li><a href="#champions">State champions</a></li>
+        <li><a href="news.html">News archive</a></li>
+      </ul></div>
+      <div><h4>Contact</h4><ul>
+        <li><span class="who">Brady Berge, Program Director</span><a href="mailto:info@kometwrestling.com">info@kometwrestling.com</a></li>
+        <li><span class="who">Ryan Hill, Head Coach</span></li>
+        <li><span class="who">Broc Threinen, Activities Director</span><a href="mailto:b.threinen@komets.k12.mn.us">b.threinen@komets.k12.mn.us</a></li>
+      </ul></div>
+      <div><h4>Get connected</h4><ul>
+        <li><a href="#alumni">Stay connected</a></li>
+        <li><a href="newsletter-dec2026.html">Newsletter</a></li>
+        <li><a href="#support">Back the program</a></li>
+        <li><a href="https://kmwrestling.sportngin.com/register/form/625442108">Youth registration</a></li>
+      </ul></div>
     </div>
     <p class="copy">&copy; 2026 Kasson-Mantorville KoMet Wrestling</p>
   </footer>
 
   <script>
+  // Schedule tabs + dim finished events
+  document.querySelectorAll('.tabs [data-tab]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.tabs [data-tab]').forEach(function (b) { b.setAttribute('aria-selected', b === btn); });
+      document.querySelectorAll('.schedule .panel').forEach(function (p) { p.hidden = p.dataset.panel !== btn.dataset.tab; });
+    });
+  });
+  var today = new Date().toISOString().slice(0, 10);
+  document.querySelectorAll('.events li[data-date]').forEach(function (li) { if (li.dataset.date < today) li.classList.add('past'); });
+
   // Season wall
   const wall = document.getElementById('season-wall');
   for (let y = 1956; y <= 2027; y++) {
@@ -245,27 +522,108 @@
 
   const input = document.getElementById('find-name');
   const results = document.querySelector('.find-results');
+  function clearWallHighlights() {
+    wall.querySelectorAll('a').forEach(a => a.classList.remove('wall-hl'));
+  }
+  function highlightYears(yearList) {
+    clearWallHighlights();
+    wall.querySelectorAll('a').forEach(a => {
+      const yr = parseInt(a.querySelector('span').textContent);
+      if (yearList.includes(yr)) a.classList.add('wall-hl');
+    });
+  }
+
   input.addEventListener('input', function() {
     const q = this.value.toLowerCase().trim();
     results.innerHTML = '';
+    clearWallHighlights();
     if (q.length < 2) return;
     const matches = wrestlers.filter(w => w[0].toLowerCase().includes(q)).slice(0, 12);
     matches.forEach(m => {
       const li = document.createElement('li');
       const yrs = m[1].length > 1 ? `${m[1][0]}-${m[1][m[1].length-1]}` : m[1][0];
-      li.textContent = `${m[0]} (${yrs})`;
+      li.innerHTML = '<b>' + m[0] + '</b> <span>(' + yrs + ')</span> ' + m[1].map(y => '<a href="seasons/' + y + '.html">' + y + '</a>').join(' ');
+      li.style.cursor = 'pointer';
+      li.addEventListener('mouseenter', function() { highlightYears(m[1]); });
+      li.addEventListener('mouseleave', function() { clearWallHighlights(); });
+      li.addEventListener('click', function(e) {
+        if (e.target.tagName === 'A') return;
+        highlightYears(m[1]);
+        wall.querySelector('.wall-hl')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
       results.appendChild(li);
     });
   });
 
   // Form handler
-  document.getElementById('alumni-form').addEventListener('submit', function(e) {
+  // Saves to the KoMet sign-up Google Form (Matthew's personal Gmail)
+  const form = document.getElementById('alumni-form');
+  const years = form.elements.years;
+  const showYears = () => { years.hidden = form.elements.type.value !== 'wrestler'; };
+  form.elements.type.addEventListener('change', showYears);
+  form.addEventListener('submit', function(e) {
     e.preventDefault();
-    alert('Thank you! Your information has been submitted.');
-    this.reset();
+    const wrestler = form.elements.type.value === 'wrestler';
+    const data = new FormData();
+    data.append('name', form.elements.name.value.trim());
+    data.append('email', form.elements.email.value.trim());
+    data.append('type', wrestler ? 'wrestler' : 'follower');
+    if (wrestler) {
+      data.append('years', years.value.trim());
+    }
+    const btn = form.querySelector('button');
+    btn.disabled = true;
+    // Send to our Worker API (sends personalized welcome email)
+    fetch('/api/join', { method: 'POST', body: data })
+      .then(r => r.json())
+      .then(d => {
+        if (d.success) {
+          document.querySelector('.join-msg').hidden = false;
+          document.querySelector('.join-msg').textContent = 'Welcome! Check your email for a personalized welcome from the KoMet Wrestling family.';
+          form.reset(); showYears();
+        } else {
+          alert('Sorry, that did not go through. Please try again.');
+        }
+      })
+      .catch(() => { alert('Sorry, that did not go through. Please try again.'); })
+      .finally(() => { btn.disabled = false; });
+    // Also send to Google Form for backup
+    const gdata = new URLSearchParams();
+    gdata.append('entry.1613365714', wrestler ? 'Alum' : 'Keep me in the loop');
+    gdata.append('entry.1808350730', form.elements.name.value.trim());
+    gdata.append('entry.1351771238', form.elements.email.value.trim());
+    if (wrestler) { gdata.append('entry.578793751', years.value.trim()); gdata.append('entry.75440855', 'Wrestler'); }
+    else { gdata.append('entry.1408672093', 'Fan'); }
+    fetch('https://docs.google.com/forms/d/e/1FAIpQLSeiby0G2ouV_kgHYR_-cmz2ADSMQ-r8QXHIM_TVaE-iRRu8eQ/formResponse', { method: 'POST', mode: 'no-cors', body: gdata });
   });
   </script>
+  <script>
+  // Map popup on schedule locations
+  document.querySelectorAll('.where').forEach(function(el) {
+    el.style.cursor = 'pointer';
+    el.title = 'View on map';
+    el.addEventListener('click', function() {
+      var loc = this.textContent.trim();
+      var q = encodeURIComponent(loc + ', Minnesota');
+      var w = 700, h = 500;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open('https://www.google.com/maps/search/' + q, 'mapWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    });
+  });
 
+  // Hero highlight rotator
+  (function () {
+    var slides = document.querySelectorAll('.hero-hl-slide');
+    if (slides.length < 2) return;
+    var idx = 0;
+    setInterval(function () {
+      slides[idx].classList.remove('active');
+      idx = (idx + 1) % slides.length;
+      slides[idx].classList.add('active');
+    }, 5000);
+  })();
+  </script>
 
   <script>
   document.addEventListener('click', function(e) {
@@ -280,5 +638,25 @@
     }
   });
   </script>
+  <script>
+  // Hero "Next up": the next three varsity events, read from the schedule list below
+  (function () {
+    var box = document.getElementById('next-up');
+    if (!box) return;
+    var today = new Date().toISOString().slice(0, 10);
+    var items = Array.prototype.filter.call(document.querySelectorAll('.panel[data-panel="varsity"] li[data-date]'), function (li) { return li.dataset.date >= today; }).slice(0, 3);
+    if (!items.length) { box.innerHTML = '<li><time>Done</time><div><b>Season complete</b><small>See you next year.</small></div></li>'; return; }
+    items.forEach(function (li) {
+      var row = document.createElement('li');
+      var t = document.createElement('time'); t.textContent = li.querySelector('.when time').textContent;
+      var d = document.createElement('div');
+      var b = document.createElement('b'); b.textContent = li.querySelector('.opp').textContent;
+      var s = document.createElement('small'); s.textContent = li.querySelector('.ha').textContent + ' \u00b7 ' + li.querySelector('.when span').textContent.replace('\u00b7', '') + ' \u00b7 ' + li.querySelector('.where').textContent;
+      d.appendChild(b); d.appendChild(s); row.appendChild(t); row.appendChild(d); box.appendChild(row);
+    });
+  })();
+  </script>
+  <script src="site.js"></script>
+  <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v21.0" nonce="komet2026"></script>
 </body>
 </html>

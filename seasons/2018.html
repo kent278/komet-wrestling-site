@@ -14,12 +14,17 @@
 
   <header class="masthead">
     <a class="brand" href="../index.html"><img src="../assets/komets-logo-ondark.png" alt="Kasson-Mantorville KoMets"><span>Wrestling</span></a>
-    <nav>
-      <a href="../index.html#history">All seasons</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span>Menu</button>
+    <nav id="site-nav" aria-label="Main">
       <a href="../index.html#schedule">Schedule</a>
+      <a href="../youth.html">Youth</a>
+      <a href="../index.html#records">History</a>
+      <a href="../index.html#champions">Champions</a>
+      <a href="../newsletter-dec2026.html">Newsletter</a>
+      <a href="../index.html#coaches">Coaches</a>
       <a href="../index.html#alumni">Alumni</a>
+      <a class="nav-cta" href="../index.html#support">Support</a>
     </nav>
-    <a class="btn btn-small" href="../index.html#alumni">Stay in the loop</a>
   </header>
 
   <main>
@@ -54,19 +59,7 @@
         <table class="lineup">
           <thead><tr><th>Wt</th><th>Wrestler</th><th>Grade</th><th>Record</th><th>State</th></tr></thead>
           <tbody>
-            <tr><td class="l-wt">106</td><td class="l-name">Logan Vaughan</td><td>9th</td><td class="l-rec">41-10</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">113</td><td class="l-name">Jared Johnson</td><td>12th</td><td class="l-rec">45-5</td><td class="l-post">3rd at state</td></tr>
-            <tr><td class="l-wt">120</td><td class="l-name">Robby Horsman</td><td>11th</td><td class="l-rec">43-9</td><td class="l-post">3rd at state</td></tr>
-            <tr><td class="l-wt">126</td><td class="l-name">Matthew Harfmann</td><td>11th</td><td class="l-rec">27-9</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">126</td><td class="l-name">Tanner Paulson</td><td>10th</td><td class="l-rec">34-13</td><td class="l-post"></td></tr>
-            <tr class="champ-row"><td class="l-wt">132</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2018-all.pdf" target="_blank">Bennett Berge</a> <span class="star">State champ</span></td><td>8th</td><td class="l-rec">42-8</td><td class="l-post">1st at state</td></tr>
-            <tr><td class="l-wt">138</td><td class="l-name">Nic VanOort</td><td>11th</td><td class="l-rec">22-17</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">145</td><td class="l-name">Dalton Andrist</td><td>11th</td><td class="l-rec">32-8</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">152</td><td class="l-name">Ethan Shea</td><td>12th</td><td class="l-rec">38-12</td><td class="l-post">3rd at state</td></tr>
-            <tr class="champ-row"><td class="l-wt">160</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2018-all.pdf" target="_blank">Patrick Kennedy</a> <span class="star">State champ</span></td><td>10th</td><td class="l-rec">30-0</td><td class="l-post">1st at state</td></tr>
-            <tr><td class="l-wt">170</td><td class="l-name">Jim Paulson</td><td>12th</td><td class="l-rec">38-14</td><td class="l-post">Section 5th</td></tr>
-            <tr><td class="l-wt">182</td><td class="l-name">Garsen Schorr</td><td>11th</td><td class="l-rec">36-10</td><td class="l-post"></td></tr>
-            <tr><td class="l-wt">220</td><td class="l-name">Brett Paulson</td><td>12th</td><td class="l-rec">23-15</td><td class="l-post"></td></tr>
+            <tr><td class="l-wt">106</td><td class="l-name">Logan Vaughan</td><td>9th</td><td class="l-rec">41-10</td><td class="l-post"></td></tr><tr><td class="l-wt">113</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2018-all.pdf" target="_blank">Jared Johnson</a></td><td>12th</td><td class="l-rec">45-5</td><td class="l-post">3rd at state</td></tr><tr><td class="l-wt">120</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2018-all.pdf" target="_blank">Robby Horsman</a></td><td>11th</td><td class="l-rec">43-9</td><td class="l-post">3rd at state</td></tr><tr><td class="l-wt">126</td><td class="l-name">Matthew Harfmann</td><td>11th</td><td class="l-rec">27-9</td><td class="l-post"></td></tr><tr><td class="l-wt">126</td><td class="l-name">Tanner Paulson</td><td>10th</td><td class="l-rec">34-13</td><td class="l-post"></td></tr><tr class="champ-row"><td class="l-wt">132</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2018-BennettBerge-138.pdf" target="_blank">Bennett Berge</a> <span class="star">State champ</span></td><td>8th</td><td class="l-rec">42-8</td><td class="l-post">1st at state</td></tr><tr><td class="l-wt">138</td><td class="l-name">Nic VanOort</td><td>11th</td><td class="l-rec">22-17</td><td class="l-post"></td></tr><tr><td class="l-wt">145</td><td class="l-name">Dalton Andrist</td><td>11th</td><td class="l-rec">32-8</td><td class="l-post"></td></tr><tr><td class="l-wt">152</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2018-all.pdf" target="_blank">Ethan Shea</a></td><td>12th</td><td class="l-rec">38-12</td><td class="l-post">3rd at state</td></tr><tr class="champ-row"><td class="l-wt">160</td><td class="l-name"><a class="bracket-link" href="../assets/brackets/2018-Kennedy-182.pdf" target="_blank">Patrick Kennedy</a> <span class="star">State champ</span></td><td>10th</td><td class="l-rec">30-0</td><td class="l-post">1st at state</td></tr><tr><td class="l-wt">170</td><td class="l-name">Jim Paulson</td><td>12th</td><td class="l-rec">38-14</td><td class="l-post">Section 5th</td></tr><tr><td class="l-wt">182</td><td class="l-name">Garsen Schorr</td><td>11th</td><td class="l-rec">36-10</td><td class="l-post"></td></tr><tr><td class="l-wt">220</td><td class="l-name">Brett Paulson</td><td>12th</td><td class="l-rec">23-15</td><td class="l-post"></td></tr>
 </tbody>
         </table>
       </div>
@@ -85,22 +78,20 @@
       <div class="coach-row"><span class="eyebrow">Assistant</span><b>Travis Wuiff</b></div>
     </section>
 
-
-    <section class="season-gallery">
-      <div class="section-head"><h2>From the archive</h2></div>
-      <div class="gallery-grid">
-        <a href="../assets/seasons/2018/02.jpg" target="_blank"><img src="../assets/seasons/2018/02.jpg" alt="2017-18 archive photo" loading="lazy"></a>
-      </div>
-    </section>
-
-
-    <section class="season-photos">
-      <div class="photos-empty">
-        <p class="eyebrow">Photos</p>
-        <h2>Got pictures from 2017-18?</h2>
-        <p>Team photos, tournament shots, newspaper clippings. Send them in and they go on this page.</p>
-        <a class="btn btn-light" href="../index.html#alumni">Send us photos</a>
-      </div>
+    <section class="season-yearbook">
+      <details>
+        <summary>
+          <div class="yearbook-cover"><img src="../assets/seasons/2018/cover.png" alt="2017-18 Yearbook Cover"></div>
+          <div class="yearbook-info">
+            <h2>2017-18 Yearbook</h2>
+            <p>1 photos from the season</p>
+            <span class="yearbook-toggle"><span class="toggle-show">View photos &darr;</span><span class="toggle-hide">Hide photos &uarr;</span></span>
+          </div>
+        </summary>
+        <div class="gallery-grid">
+          <a href="../assets/seasons/2018/02.jpg" target="_blank"><img src="../assets/seasons/2018/02.jpg" alt="2017-18 archive photo" loading="lazy"></a>
+        </div>
+      </details>
     </section>
 
     <nav class="season-nav">
@@ -127,5 +118,6 @@
     }
   });
   </script>
+  <script src="../site.js"></script>
 </body>
 </html>

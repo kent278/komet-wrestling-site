@@ -8,6 +8,7 @@
       <a href="../index.html#records">History</a>
       <a href="../index.html#champions">Champions</a>
       <a href="../newsletter-dec2026.html">Newsletter</a>
+      <a href="../girls.html">Girls</a>
       <a href="../index.html#coaches">Coaches</a>
       <a href="../index.html#alumni">Alumni</a>
       <a class="nav-cta" href="../index.html#support">Support</a>
@@ -56,6 +57,60 @@
         </div>
       </details>
     </section>
+    <!-- FROM THE ARCHIVE -->
+    <section style="padding:clamp(32px,5vw,64px) var(--pad);border-top:1px solid var(--line);">
+      <div class="section-head">
+        <h2>From the archive</h2>
+        <p class="note">Year twenty-one. Klaus Alberts goes to state, 12-2 dual record, and an 8th grader leads the future.</p>
+      </div>
+
+      <div style="max-width:800px;margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.4rem,3vw,2rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Alberts competes in state meet</h3>
+        <blockquote style="border-left:4px solid var(--royal);padding:16px 20px;margin:0 0 16px;font-size:15px;line-height:1.7;color:var(--muted);font-style:italic;">
+          "Once again Klaus Alberts had an outstanding season. Klaus placed first in the following tournaments: Ellendale, Morristown, HVL, and District 4A."
+        </blockquote>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          <strong>Klaus Alberts</strong> qualified for the <strong>State Tournament</strong> by placing 2nd at Region 1A — K-M's first state entrant since 1961 (15-year gap). He won his first match at state. Overall record <strong>27-5-1</strong>. <strong>Steve Schmoll</strong> placed 2nd at Districts and 4th at Region. The KoMets went <strong>12-2</strong> with dominant wins over Wabasha-Kellogg (61-3) and Zumbrota (44-9).
+        </p>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          8th grader <strong>Roger Allen</strong> went 18-7-2, proving the youth pipeline was working. <strong>Jon Berge</strong> appeared on the squad — the first glimpse of the Berge family name at K-M.
+        </p>
+      </div>
+
+      <div style="margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.2rem,2vw,1.6rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Newspaper clippings &amp; photos</h3>
+        <div class="gallery-grid">
+          <a href="../assets/seasons/1976/archive-alberts-state.png" class="bracket-link"><img src="../assets/seasons/1976/archive-alberts-state.png" alt="1976: Alberts Competes In State Meet" loading="lazy"></a>
+          <a href="../assets/seasons/1976/archive-yearbook-results.png" class="bracket-link"><img src="../assets/seasons/1976/archive-yearbook-results.png" alt="1976: 12-2 dual record" loading="lazy"></a>
+          <a href="../assets/seasons/1976/archive-stat-summary.jpg" class="bracket-link"><img src="../assets/seasons/1976/archive-stat-summary.jpg" alt="1976 Season summary with squad records" loading="lazy"></a>
+          <a href="../assets/seasons/1976/archive-individual-records.jpg" class="bracket-link"><img src="../assets/seasons/1976/archive-individual-records.jpg" alt="1976 Individual records" loading="lazy"></a>
+          <a href="../assets/seasons/1976/archive-varsity-team.png" class="bracket-link"><img src="../assets/seasons/1976/archive-varsity-team.png" alt="1976 Varsity team" loading="lazy"></a>
+          <a href="../assets/seasons/1976/archive-kimble.png" class="bracket-link"><img src="../assets/seasons/1976/archive-kimble.png" alt="Larry Kimble" loading="lazy"></a>
+          <a href="../assets/seasons/1976/archive-grunklee.png" class="bracket-link"><img src="../assets/seasons/1976/archive-grunklee.png" alt="Mark Grunklee" loading="lazy"></a>
+          <a href="../assets/seasons/1976/archive-season-preview.jpg" class="bracket-link"><img src="../assets/seasons/1976/archive-season-preview.jpg" alt="1975 DCI preview" loading="lazy"></a>
+        </div>
+      </div>
+
+      <div style="background:rgba(56,62,138,.08);border-radius:8px;padding:20px 24px;max-width:600px;">
+        <p style="font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--royal);margin:0 0 8px;">Did you know?</p>
+        <p style="font-size:15px;line-height:1.6;margin:0;">In 1975-76, Klaus Alberts became K-M's first state qualifier since 1961. He went 27-5-1 and won his first state match. An 8th grader named Roger Allen went 18-7-2 — the youth program was paying dividends. And Jon Berge appeared on the squad, the first glimpse of the Berge wrestling dynasty.</p>
+      </div>
+    </section>
+
     <nav class="season-nav"><a href="1975.html">&larr; 1974-75</a> | <a href="1977.html">1976-77 &rarr;</a></nav>
-  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../site.js"></script>
+  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../coaches.js"></script>
+  <script src="../site.js"></script>
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body></html>

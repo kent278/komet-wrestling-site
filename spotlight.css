@@ -112,8 +112,8 @@ section, .masthead, body > footer, .season-nav, .season-photo { padding-left: ma
 
 /* Hero highlight rotator */
 .hero-highlights { position: relative; min-height: 160px; }
-.hero-hl-slide { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease; }
-.hero-hl-slide.active { position: relative; opacity: 1; }
+.hero-hl-slide { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease; pointer-events: none; z-index: 0; }
+.hero-hl-slide.active { position: relative; opacity: 1; pointer-events: auto; z-index: 1; }
 .hero-hl-card { display: block; background: rgba(56, 62, 138, .25); border: 1px solid rgba(255,255,255,.12); border-radius: var(--r); padding: 20px 22px; text-decoration: none; transition: background .2s, border-color .2s; }
 .hero-hl-card:hover { background: rgba(56, 62, 138, .4); border-color: rgba(255,255,255,.25); }
 .hero-hl-tag { display: block; font: 700 10px/1 var(--body); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }

@@ -8,6 +8,7 @@
       <a href="../index.html#records">History</a>
       <a href="../index.html#champions">Champions</a>
       <a href="../newsletter-dec2026.html">Newsletter</a>
+      <a href="../girls.html">Girls</a>
       <a href="../index.html#coaches">Coaches</a>
       <a href="../index.html#alumni">Alumni</a>
       <a class="nav-cta" href="../index.html#support">Support</a>
@@ -44,6 +45,59 @@
         </div>
       </details>
     </section>
+    <!-- FROM THE ARCHIVE -->
+    <section style="padding:clamp(32px,5vw,64px) var(--pad);border-top:1px solid var(--line);">
+      <div class="section-head">
+        <h2>From the archive</h2>
+        <p class="note">Year three. K-M sends six wrestlers to the District Three tournament and competes at the Region One meet in Winona.</p>
+      </div>
+
+      <!-- GROWING THE PROGRAM -->
+      <div style="max-width:800px;margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.4rem,3vw,2rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Year three: Postseason bound</h3>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          In just the program's third year, K-M sent six wrestlers to the <strong>District Three tournament</strong> at Coffman gym in Rochester: Bill Brekke (95#), Dave Rubbin (112#), Larry Dahle (133#), Lennis Spicer (138#), Phil Brekke (154#), and Ronald Fuchs (165#). The Rochester Post-Bulletin noted that "undefeated St. Charles rates as the favorite" but listed Kasson-Mantorville among the competitors.
+        </p>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          The original <strong>hand-written match scorecards</strong> survive from this era — period-by-period scoring in red and black ink, tracking takedowns, reversals, escapes, and pins for every match. These are some of the earliest records of K-M wrestling ever kept.
+        </p>
+      </div>
+
+      <!-- NEWSPAPER & SCORECARDS -->
+      <div style="margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.2rem,2vw,1.6rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Newspaper clippings &amp; original scorecards</h3>
+        <p style="font-size:14px;color:var(--muted);margin:0 0 16px;">From the Rochester Post-Bulletin and the original stat book. Click to enlarge.</p>
+        <div class="gallery-grid">
+          <a href="../assets/seasons/1958/archive-district-meet.jpg" class="bracket-link"><img src="../assets/seasons/1958/archive-district-meet.jpg" alt="1958 Post-Bulletin: Wrestling Meet Plans Completed — K-M wrestlers listed" loading="lazy"></a>
+          <a href="../assets/seasons/1958/archive-district-results.jpg" class="bracket-link"><img src="../assets/seasons/1958/archive-district-results.jpg" alt="1958 District Meet Results" loading="lazy"></a>
+          <a href="../assets/seasons/1958/archive-region-results.jpg" class="bracket-link"><img src="../assets/seasons/1958/archive-region-results.jpg" alt="1958 Post-Bulletin: Hallenbeck, Rommel Win Region One Mat Crowns" loading="lazy"></a>
+          <a href="../assets/seasons/1958/archive-state-day1.jpg" class="bracket-link"><img src="../assets/seasons/1958/archive-state-day1.jpg" alt="1958 State Tournament Day 1 coverage" loading="lazy"></a>
+          <a href="../assets/seasons/1958/archive-scorecard-stcharles.jpg" class="bracket-link"><img src="../assets/seasons/1958/archive-scorecard-stcharles.jpg" alt="1957 Hand-written match scorecard — K-M vs St. Charles" loading="lazy"></a>
+          <a href="../assets/seasons/1958/archive-varsity-team.png" class="bracket-link"><img src="../assets/seasons/1958/archive-varsity-team.png" alt="1958 Varsity team — Vanderhyde, Sorensen, Fuchs, Brekke, Sandeno, Spicer, Dahle, Harris, Kubiatowicz, Calhoun, Brekke, Spilman" loading="lazy"></a>
+        </div>
+      </div>
+
+      <!-- SOCIAL MEDIA HOOK -->
+      <div style="background:rgba(56,62,138,.08);border-radius:8px;padding:20px 24px;max-width:600px;">
+        <p style="font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--royal);margin:0 0 8px;">Did you know?</p>
+        <p style="font-size:15px;line-height:1.6;margin:0;">By its third season (1957-58), K-M was sending wrestlers to the District and Region tournaments. The original hand-written match scorecards — tracking every takedown, reversal, and pin in red and black ink — still survive. They're some of the earliest records of KoMet wrestling ever kept.</p>
+      </div>
+    </section>
+
     <nav class="season-nav"><a href="1957.html">&larr; 1956-57</a> | <a href="1959.html">1958-59 &rarr;</a></nav>
-  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../site.js"></script>
+  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../coaches.js"></script>
+  <script src="../site.js"></script>
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body></html>

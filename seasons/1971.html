@@ -8,6 +8,7 @@
       <a href="../index.html#records">History</a>
       <a href="../index.html#champions">Champions</a>
       <a href="../newsletter-dec2026.html">Newsletter</a>
+      <a href="../girls.html">Girls</a>
       <a href="../index.html#coaches">Coaches</a>
       <a href="../index.html#alumni">Alumni</a>
       <a class="nav-cta" href="../index.html#support">Support</a>
@@ -58,6 +59,69 @@
         </div>
       </details>
     </section>
+    <!-- FROM THE ARCHIVE -->
+    <section style="padding:clamp(32px,5vw,64px) var(--pad);border-top:1px solid var(--line);">
+      <div class="section-head">
+        <h2>From the archive</h2>
+        <p class="note">Year sixteen. "Really a great one." Third in the HVL, two regional qualifiers, and a rare glimpse inside the wrestling room.</p>
+      </div>
+
+      <!-- GREAT SEASON -->
+      <div style="max-width:800px;margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.4rem,3vw,2rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Really a great one</h3>
+        <blockquote style="border-left:4px solid var(--royal);padding:16px 20px;margin:0 0 16px;font-size:15px;line-height:1.7;color:var(--muted);font-style:italic;">
+          "The Wrestling Squad for the 1970-71 school year was really a great one. We came in third place in the Hiawatha Valley League. Only undefeated St. Charles and Stewartville were ahead of us."
+        </blockquote>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          &mdash; K-M Yearbook, 1971. <strong>Steve Hairsine</strong> (133#) and <strong>Tom Threinen</strong> (145#) advanced to the <strong>Regional Tournament in Albert Lea</strong> — Threinen qualifying for the second consecutive year after his 39-5 season in 1970. Seven seniors wrestled their final match at home against Byron.
+        </p>
+      </div>
+
+      <!-- THE WRESTLING ROOM -->
+      <div style="max-width:800px;margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.2rem,2vw,1.6rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Inside the wrestling room</h3>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          The yearbook included a rare "Glimpse of the wrestling room" photo — wrestlers on the mat during practice, the same room where the program would develop champions for decades. This is one of the earliest practice photos in the K-M archive, capturing the daily work that happened behind closed doors.
+        </p>
+      </div>
+
+      <!-- NEWSPAPER & PHOTOS -->
+      <div style="margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.2rem,2vw,1.6rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Photos &amp; clippings</h3>
+        <p style="font-size:14px;color:var(--muted);margin:0 0 16px;">From the yearbook, DCI, and Rochester Post-Bulletin. Click to enlarge.</p>
+        <div class="gallery-grid">
+          <a href="../assets/seasons/1971/archive-yearbook-recap.png" class="bracket-link"><img src="../assets/seasons/1971/archive-yearbook-recap.png" alt="1971 Yearbook: 'Really a great one' — 3rd in HVL, Hairsine and Threinen to Regionals" loading="lazy"></a>
+          <a href="../assets/seasons/1971/archive-wrestling-room.png" class="bracket-link"><img src="../assets/seasons/1971/archive-wrestling-room.png" alt="1971 Yearbook: Glimpse of the wrestling room — rare practice photo" loading="lazy"></a>
+          <a href="../assets/seasons/1971/archive-varsity-team.png" class="bracket-link"><img src="../assets/seasons/1971/archive-varsity-team.png" alt="1971 Varsity team" loading="lazy"></a>
+          <a href="../assets/seasons/1971/archive-action-photos.png" class="bracket-link"><img src="../assets/seasons/1971/archive-action-photos.png" alt="1971 Yearbook wrestling action photos" loading="lazy"></a>
+          <a href="../assets/seasons/1971/archive-wrestler-portraits.png" class="bracket-link"><img src="../assets/seasons/1971/archive-wrestler-portraits.png" alt="1971 103#, 133#, 145# wrestler portraits" loading="lazy"></a>
+          <a href="../assets/seasons/1971/archive-cheerleaders.png" class="bracket-link"><img src="../assets/seasons/1971/archive-cheerleaders.png" alt="1971 Wrestling Cheerleaders: Smalley, Robb, Carney" loading="lazy"></a>
+          <a href="../assets/seasons/1971/archive-km-vs-byron.jpg" class="bracket-link"><img src="../assets/seasons/1971/archive-km-vs-byron.jpg" alt="1971 Post-Bulletin: KM vs Byron" loading="lazy"></a>
+          <a href="../assets/seasons/1971/archive-schedule.jpg" class="bracket-link"><img src="../assets/seasons/1971/archive-schedule.jpg" alt="1970-71 Wrestling Schedule" loading="lazy"></a>
+        </div>
+      </div>
+
+      <!-- SOCIAL MEDIA HOOK -->
+      <div style="background:rgba(56,62,138,.08);border-radius:8px;padding:20px 24px;max-width:600px;">
+        <p style="font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--royal);margin:0 0 8px;">Did you know?</p>
+        <p style="font-size:15px;line-height:1.6;margin:0;">The 1971 yearbook included a rare photo inside the K-M wrestling room during practice. The same room where the program started in 1956 would go on to produce 18 state champions. Tom Threinen qualified for Regionals for the second straight year — the Threinen family had been wrestling at K-M since 1962.</p>
+      </div>
+    </section>
+
     <nav class="season-nav"><a href="1970.html">&larr; 1969-70</a> | <a href="1972.html">1971-72 &rarr;</a></nav>
-  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../site.js"></script>
+  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../coaches.js"></script>
+  <script src="../site.js"></script>
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body></html>

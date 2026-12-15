@@ -8,6 +8,7 @@
       <a href="../index.html#records">History</a>
       <a href="../index.html#champions">Champions</a>
       <a href="../newsletter-dec2026.html">Newsletter</a>
+      <a href="../girls.html">Girls</a>
       <a href="../index.html#coaches">Coaches</a>
       <a href="../index.html#alumni">Alumni</a>
       <a class="nav-cta" href="../index.html#support">Support</a>
@@ -59,6 +60,61 @@
         </div>
       </details>
     </section>
+    <!-- FROM THE ARCHIVE -->
+    <section style="padding:clamp(32px,5vw,64px) var(--pad);border-top:1px solid var(--line);">
+      <div class="section-head">
+        <h2>From the archive</h2>
+        <p class="note">Year eighteen. The Hoehn family spans three generations of K-M wrestlers. Numbered wrestling shirts debut.</p>
+      </div>
+
+      <!-- HOEHN DYNASTY -->
+      <div style="max-width:800px;margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.4rem,3vw,2rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Three generations of Hoehns</h3>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          The 1972-73 roster featured both <strong>Paul Hoehn</strong> (senior, 155#) and <strong>John Hoehn</strong> (freshman) — the latest in a wrestling family that dated back to <strong>Mark Hoehn</strong> who competed at state in 1965 and <strong>Dave Hoehn</strong> who captained the 1964 team. The DCI lettermen photo shows them side by side in numbered "K-M Wrestling" t-shirts — a new look for the program.
+        </p>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          The KoMets finished <strong>4th at the HVL Tournament</strong> under Coach King. Senior standouts included Paul Hoehn, Doug Kimble (140#), Galen Johnson (119#), and Mike Zelinski (125#). The yearbook captured "the tense moment of the coaches" — a candid shot of the coaching staff watching from matside.
+        </p>
+      </div>
+
+      <!-- NEWSPAPER & PHOTOS -->
+      <div style="margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.2rem,2vw,1.6rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Newspaper clippings &amp; photos</h3>
+        <p style="font-size:14px;color:var(--muted);margin:0 0 16px;">From the DCI and yearbook. Click to enlarge.</p>
+        <div class="gallery-grid">
+          <a href="../assets/seasons/1973/archive-lettermen.jpg" class="bracket-link"><img src="../assets/seasons/1973/archive-lettermen.jpg" alt="1972 DCI: K-M Wrestlers — returning lettermen in numbered K-M Wrestling shirts" loading="lazy"></a>
+          <a href="../assets/seasons/1973/archive-yearbook-recap.png" class="bracket-link"><img src="../assets/seasons/1973/archive-yearbook-recap.png" alt="1973 Yearbook: scores, coaches' tense moment, senior standouts" loading="lazy"></a>
+          <a href="../assets/seasons/1973/archive-action-photos.png" class="bracket-link"><img src="../assets/seasons/1973/archive-action-photos.png" alt="1973 Yearbook wrestling action photos" loading="lazy"></a>
+          <a href="../assets/seasons/1973/archive-varsity-team.jpg" class="bracket-link"><img src="../assets/seasons/1973/archive-varsity-team.jpg" alt="1973 Varsity team" loading="lazy"></a>
+          <a href="../assets/seasons/1973/archive-cheerleaders.png" class="bracket-link"><img src="../assets/seasons/1973/archive-cheerleaders.png" alt="1973 Wrestling Cheerleaders" loading="lazy"></a>
+          <a href="../assets/seasons/1973/archive-jv-team.png" class="bracket-link"><img src="../assets/seasons/1973/archive-jv-team.png" alt="1973 JV team" loading="lazy"></a>
+          <a href="../assets/seasons/1973/archive-c-squad.png" class="bracket-link"><img src="../assets/seasons/1973/archive-c-squad.png" alt="1973 C Squad" loading="lazy"></a>
+          <a href="../assets/seasons/1973/archive-morristown-tourney.jpg" class="bracket-link"><img src="../assets/seasons/1973/archive-morristown-tourney.jpg" alt="1973 DCI: Morristown Tournament" loading="lazy"></a>
+        </div>
+      </div>
+
+      <!-- SOCIAL MEDIA HOOK -->
+      <div style="background:rgba(56,62,138,.08);border-radius:8px;padding:20px 24px;max-width:600px;">
+        <p style="font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--royal);margin:0 0 8px;">Did you know?</p>
+        <p style="font-size:15px;line-height:1.6;margin:0;">In 1972-73, the K-M wrestling roster included both Paul Hoehn (senior) and John Hoehn (freshman) — continuing a family legacy that started with Dave Hoehn as captain in 1964 and Mark Hoehn competing at state in 1965. Wrestling families like the Hoehns, Threinens, Heads, and Alberts were the backbone of K-M's growth.</p>
+      </div>
+    </section>
+
     <nav class="season-nav"><a href="1972.html">&larr; 1971-72</a> | <a href="1974.html">1973-74 &rarr;</a></nav>
-  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../site.js"></script>
+  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../coaches.js"></script>
+  <script src="../site.js"></script>
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body></html>

@@ -8,6 +8,7 @@
       <a href="../index.html#records">History</a>
       <a href="../index.html#champions">Champions</a>
       <a href="../newsletter-dec2026.html">Newsletter</a>
+      <a href="../girls.html">Girls</a>
       <a href="../index.html#coaches">Coaches</a>
       <a href="../index.html#alumni">Alumni</a>
       <a class="nav-cta" href="../index.html#support">Support</a>
@@ -55,6 +56,61 @@
         </div>
       </details>
     </section>
+    <!-- FROM THE ARCHIVE -->
+    <section style="padding:clamp(32px,5vw,64px) var(--pad);border-top:1px solid var(--line);">
+      <div class="section-head">
+        <h2>From the archive</h2>
+        <p class="note">Year twenty-four. "Pin 'Em." Coach Roberts demonstrates technique, and the next generation develops.</p>
+      </div>
+
+      <!-- PIN EM -->
+      <div style="max-width:800px;margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.4rem,3vw,2rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Pin 'Em</h3>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          Co-captains <strong>Mike Rasmussen</strong> and <strong>Marlin Madery</strong> led the 1978-79 KoMets under Coach Roberts. The yearbook captured the program's spirit with a "Pin 'Em" spread featuring action shots, Coach Roberts demonstrating moves in practice, pre-match preparation, and cheerleaders rallying the crowd.
+        </p>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          <strong>Tom O'Brien</strong> posted an 11-6 record and was named most improved. <strong>Rick Rowan</strong> went 10-6 and also earned most improved honors. <strong>Kyle Henry</strong> made an immediate impact in his first year on the A squad with an outstanding record. The Brossard family continued with <strong>Brian Brossard</strong> earning a letter.
+        </p>
+      </div>
+
+      <!-- NEWSPAPER & PHOTOS -->
+      <div style="margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.2rem,2vw,1.6rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Photos &amp; clippings</h3>
+        <p style="font-size:14px;color:var(--muted);margin:0 0 16px;">From the yearbook and DCI. Click to enlarge.</p>
+        <div class="gallery-grid">
+          <a href="../assets/seasons/1979/archive-captains.png" class="bracket-link"><img src="../assets/seasons/1979/archive-captains.png" alt="1979 Co-Captains Mike Rasmussen and Marlin Madery" loading="lazy"></a>
+          <a href="../assets/seasons/1979/archive-pin-em.png" class="bracket-link"><img src="../assets/seasons/1979/archive-pin-em.png" alt="1979 Yearbook: Pin 'Em — action photos, Coach Roberts demonstrating, pre-match" loading="lazy"></a>
+          <a href="../assets/seasons/1979/archive-yearbook-recap.png" class="bracket-link"><img src="../assets/seasons/1979/archive-yearbook-recap.png" alt="1979 Yearbook: O'Brien 11-6, Rowan 10-6, Henry outstanding, Brossard letter winner" loading="lazy"></a>
+          <a href="../assets/seasons/1979/archive-snow-cunningham.png" class="bracket-link"><img src="../assets/seasons/1979/archive-snow-cunningham.png" alt="Robert Snow and Lane Cunningham wrestling" loading="lazy"></a>
+          <a href="../assets/seasons/1979/archive-varsity-team.png" class="bracket-link"><img src="../assets/seasons/1979/archive-varsity-team.png" alt="1979 Varsity team" loading="lazy"></a>
+          <a href="../assets/seasons/1979/archive-cheerleaders.png" class="bracket-link"><img src="../assets/seasons/1979/archive-cheerleaders.png" alt="1979 Wrestling Cheerleaders" loading="lazy"></a>
+          <a href="../assets/seasons/1979/archive-jv-team.png" class="bracket-link"><img src="../assets/seasons/1979/archive-jv-team.png" alt="1979 JV team" loading="lazy"></a>
+          <a href="../assets/seasons/1979/archive-season-preview.jpg" class="bracket-link"><img src="../assets/seasons/1979/archive-season-preview.jpg" alt="1978 DCI: Season Preview" loading="lazy"></a>
+        </div>
+      </div>
+
+      <!-- SOCIAL MEDIA HOOK -->
+      <div style="background:rgba(56,62,138,.08);border-radius:8px;padding:20px 24px;max-width:600px;">
+        <p style="font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--royal);margin:0 0 8px;">Did you know?</p>
+        <p style="font-size:15px;line-height:1.6;margin:0;">The 1979 yearbook featured a "Pin 'Em" spread with Coach Roberts demonstrating moves in practice — a rare look at how technique was taught in the wrestling room. The program was 24 years old and developing wrestlers from youth through varsity, the same pipeline model that K-M uses today.</p>
+      </div>
+    </section>
+
     <nav class="season-nav"><a href="1978.html">&larr; 1977-78</a> | <a href="1980.html">1979-80 &rarr;</a></nav>
-  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../site.js"></script>
+  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../coaches.js"></script>
+  <script src="../site.js"></script>
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body></html>

@@ -8,6 +8,7 @@
       <a href="../index.html#records">History</a>
       <a href="../index.html#champions">Champions</a>
       <a href="../newsletter-dec2026.html">Newsletter</a>
+      <a href="../girls.html">Girls</a>
       <a href="../index.html#coaches">Coaches</a>
       <a href="../index.html#alumni">Alumni</a>
       <a class="nav-cta" href="../index.html#support">Support</a>
@@ -59,6 +60,64 @@
         </div>
       </details>
     </section>
+    <!-- FROM THE ARCHIVE -->
+    <section style="padding:clamp(32px,5vw,64px) var(--pad);border-top:1px solid var(--line);">
+      <div class="section-head">
+        <h2>From the archive</h2>
+        <p class="note">Year twelve. New coach, fast start, and a dominant 11-3 season.</p>
+      </div>
+
+      <!-- NEW ERA -->
+      <div style="max-width:800px;margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.4rem,3vw,2rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Fast start in the mat race</h3>
+        <blockquote style="border-left:4px solid var(--royal);padding:16px 20px;margin:0 0 16px;font-size:15px;line-height:1.7;color:var(--muted);font-style:italic;">
+          "It was a fitting Hiawatha Valley Conference wrestling opener with defending co-champions Kasson-Mantorville and Lake City clashing Tuesday night. And the KoMets came out on top in their bid to retain the pinnacle as they posted a 25-21 triumph."
+        </blockquote>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          &mdash; Rochester Post-Bulletin, November 1966. Under new coach <strong>L. Peterson</strong>, the KoMets opened the season by beating defending co-champion Lake City 25-21. Tom Treinen and Al Head got key pins. The team went on to post an <strong>11-3 record</strong> with dominant wins over Zumbrota (34-5, 37-11), Plainview (30-18), and Kenyon (35-5).
+        </p>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          The yearbook featured individual wrestler portraits alongside action shots — a sign of the program's growing stature at K-M. Names like <strong>Burton Fjerstad</strong> appear on the roster, connecting to the Fjerstad family still wrestling at K-M today (Jorja Fjerstad on the 2026 girls team). <strong>Al Head</strong> continued the Head family wrestling legacy.
+        </p>
+      </div>
+
+      <!-- NEWSPAPER & PHOTOS -->
+      <div style="margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.2rem,2vw,1.6rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Newspaper clippings &amp; photos</h3>
+        <p style="font-size:14px;color:var(--muted);margin:0 0 16px;">From the Rochester Post-Bulletin, DCI, and yearbook. Click to enlarge.</p>
+        <div class="gallery-grid">
+          <a href="../assets/seasons/1967/archive-fast-start.jpg" class="bracket-link"><img src="../assets/seasons/1967/archive-fast-start.jpg" alt="1966 Post-Bulletin: KoMets Off To Fast Start In Mat Race — beat Lake City 25-21" loading="lazy"></a>
+          <a href="../assets/seasons/1967/archive-yearbook-recap.png" class="bracket-link"><img src="../assets/seasons/1967/archive-yearbook-recap.png" alt="1967 Yearbook: A Squad — 11-3 record with scores" loading="lazy"></a>
+          <a href="../assets/seasons/1967/archive-wrestler-pics.png" class="bracket-link"><img src="../assets/seasons/1967/archive-wrestler-pics.png" alt="1967 Yearbook: wrestler portraits and action photos" loading="lazy"></a>
+          <a href="../assets/seasons/1967/archive-coach-peterson.jpg" class="bracket-link"><img src="../assets/seasons/1967/archive-coach-peterson.jpg" alt="Coach L. Peterson — Consumer Education teacher" loading="lazy"></a>
+          <a href="../assets/seasons/1967/archive-fjerstad.jpg" class="bracket-link"><img src="../assets/seasons/1967/archive-fjerstad.jpg" alt="Burton Fjerstad — early Fjerstad family wrestler" loading="lazy"></a>
+          <a href="../assets/seasons/1967/archive-dci-wrestlers.jpg" class="bracket-link"><img src="../assets/seasons/1967/archive-dci-wrestlers.jpg" alt="1966 DCI: KoMet Wrestlers" loading="lazy"></a>
+          <a href="../assets/seasons/1967/archive-hvl-standings.jpg" class="bracket-link"><img src="../assets/seasons/1967/archive-hvl-standings.jpg" alt="1967 Post-Bulletin: HVL Final Standings" loading="lazy"></a>
+          <a href="../assets/seasons/1967/archive-skogen.jpg" class="bracket-link"><img src="../assets/seasons/1967/archive-skogen.jpg" alt="David Skogen" loading="lazy"></a>
+        </div>
+      </div>
+
+      <!-- SOCIAL MEDIA HOOK -->
+      <div style="background:rgba(56,62,138,.08);border-radius:8px;padding:20px 24px;max-width:600px;">
+        <p style="font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--royal);margin:0 0 8px;">Did you know?</p>
+        <p style="font-size:15px;line-height:1.6;margin:0;">In 1966-67, the KoMets opened with a 25-21 win over defending co-champion Lake City and went on to post an 11-3 record. Burton Fjerstad wrestled for K-M that year — the Fjerstad family name still appears on K-M rosters today, with Jorja Fjerstad on the 2026 girls team.</p>
+      </div>
+    </section>
+
     <nav class="season-nav"><a href="1966.html">&larr; 1965-66</a> | <a href="1968.html">1967-68 &rarr;</a></nav>
-  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../site.js"></script>
+  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../coaches.js"></script>
+  <script src="../site.js"></script>
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body></html>

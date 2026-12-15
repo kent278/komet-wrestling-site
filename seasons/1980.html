@@ -8,6 +8,7 @@
       <a href="../index.html#records">History</a>
       <a href="../index.html#champions">Champions</a>
       <a href="../newsletter-dec2026.html">Newsletter</a>
+      <a href="../girls.html">Girls</a>
       <a href="../index.html#coaches">Coaches</a>
       <a href="../index.html#alumni">Alumni</a>
       <a class="nav-cta" href="../index.html#support">Support</a>
@@ -60,6 +61,61 @@
         </div>
       </details>
     </section>
+    <!-- FROM THE ARCHIVE -->
+    <section style="padding:clamp(32px,5vw,64px) var(--pad);border-top:1px solid var(--line);">
+      <div class="section-head">
+        <h2>From the archive</h2>
+        <p class="note">Year twenty-five. A quarter century of K-M wrestling. Brett Rasmussen pins in 24 seconds, and "wrestling is a lot of team support."</p>
+      </div>
+
+      <!-- 25 YEARS -->
+      <div style="max-width:800px;margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.4rem,3vw,2rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">A quarter century on the mat</h3>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          Twenty-five years after Cletus Blegen organized the first wrestling squad, K-M wrestling was a fixture of the community. The yearbook featured a hand-drawn Komets mascot in a singlet alongside the season results, and captioned one photo <strong>"Wrestling is... a lot of team support!!!"</strong> — capturing the fan section that had grown from empty bleachers in 1956 to a packed gym.
+        </p>
+        <p style="font-size:15px;line-height:1.7;color:var(--muted);margin:0 0 16px;">
+          <strong>Brett Rasmussen</strong> made headlines in the DCI after recording the <strong>quickest pin at the John Marshall tournament — 24 seconds</strong>. <strong>Lane Cunningham</strong> and <strong>Robert Snow</strong> were also featured in individual DCI profiles. The program ran both A-team and B-team full schedules, with the B-team competing in 12 duals — the depth of the program was at an all-time high.
+        </p>
+      </div>
+
+      <!-- NEWSPAPER & PHOTOS -->
+      <div style="margin:0 0 48px;">
+        <h3 style="font:900 clamp(1.2rem,2vw,1.6rem)/1.1 var(--display);text-transform:uppercase;margin:0 0 16px;">Newspaper clippings &amp; photos</h3>
+        <p style="font-size:14px;color:var(--muted);margin:0 0 16px;">From the DCI and yearbook. Click to enlarge.</p>
+        <div class="gallery-grid">
+          <a href="../assets/seasons/1980/archive-rasmussen-pin.jpg" class="bracket-link"><img src="../assets/seasons/1980/archive-rasmussen-pin.jpg" alt="1979 DCI: Brett Rasmussen — quickest pin at JM tournament, 24 seconds" loading="lazy"></a>
+          <a href="../assets/seasons/1980/archive-yearbook-results.png" class="bracket-link"><img src="../assets/seasons/1980/archive-yearbook-results.png" alt="1980 Yearbook: K-M Wrestling with hand-drawn mascot, A and B team records" loading="lazy"></a>
+          <a href="../assets/seasons/1980/archive-yearbook-action.png" class="bracket-link"><img src="../assets/seasons/1980/archive-yearbook-action.png" alt="1980 Yearbook: action photos, cheerleaders, coaching, fan support" loading="lazy"></a>
+          <a href="../assets/seasons/1980/archive-cunningham.jpg" class="bracket-link"><img src="../assets/seasons/1980/archive-cunningham.jpg" alt="1979 DCI: Lane Cunningham" loading="lazy"></a>
+          <a href="../assets/seasons/1980/archive-snow.jpg" class="bracket-link"><img src="../assets/seasons/1980/archive-snow.jpg" alt="1979 DCI: Robert Snow" loading="lazy"></a>
+          <a href="../assets/seasons/1980/archive-varsity-team.png" class="bracket-link"><img src="../assets/seasons/1980/archive-varsity-team.png" alt="1980 Varsity team" loading="lazy"></a>
+          <a href="../assets/seasons/1980/archive-wrestling-pics.png" class="bracket-link"><img src="../assets/seasons/1980/archive-wrestling-pics.png" alt="1980 Wrestling pictures" loading="lazy"></a>
+          <a href="../assets/seasons/1980/archive-preview.jpg" class="bracket-link"><img src="../assets/seasons/1980/archive-preview.jpg" alt="1979 DCI: KM Wrestling Preview" loading="lazy"></a>
+        </div>
+      </div>
+
+      <!-- SOCIAL MEDIA HOOK -->
+      <div style="background:rgba(56,62,138,.08);border-radius:8px;padding:20px 24px;max-width:600px;">
+        <p style="font:700 11px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--royal);margin:0 0 8px;">Did you know?</p>
+        <p style="font-size:15px;line-height:1.6;margin:0;">The 1979-80 season marked K-M wrestling's 25th anniversary. Brett Rasmussen pinned an opponent in 24 seconds at the John Marshall tournament. The yearbook's hand-drawn Komets mascot in a singlet was a sign of how much the sport had become part of the school's identity — a quarter century after the program started with 15 kids and a 1-7 record.</p>
+      </div>
+    </section>
+
     <nav class="season-nav"><a href="1979.html">&larr; 1978-79</a> | <a href="1981.html">1980-81 &rarr;</a></nav>
-  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../site.js"></script>
+  </main><footer><p class="copy">&copy; 2026 KoMet Wrestling</p></footer>  <script src="../coaches.js"></script>
+  <script src="../site.js"></script>
+  <script>
+  document.addEventListener('click', function(e) {
+    var link = e.target.closest('.bracket-link');
+    if (link) {
+      e.preventDefault();
+      var url = link.href;
+      var w = 900, h = 650;
+      var left = (screen.width - w) / 2;
+      var top = (screen.height - h) / 2;
+      window.open(url, 'bracketWindow', 'width=' + w + ',height=' + h + ',left=' + left + ',top=' + top + ',scrollbars=yes,resizable=yes');
+    }
+  });
+  </script>
 </body></html>

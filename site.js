@@ -15,6 +15,53 @@
   });
 })();
 
+// Click counter: each tap on a link, button, score, bracket or the name search
+// sends one anonymous line (what was tapped and on which page) to the private
+// visitor page. Runs first so the viewer and search handlers can't hide taps.
+(function () {
+  var URL_C = 'https://stats.kometwrestling.com/c';
+  var page = location.pathname.replace(/\.html$/, '').replace(/\/index$/, '/') || '/';
+  function send(k, l) {
+    if (!l) return;
+    var body = JSON.stringify({ k: k, l: l, p: page });
+    try { if (navigator.sendBeacon && navigator.sendBeacon(URL_C, body)) return; } catch (e) {}
+    try { fetch(URL_C, { method: 'POST', body: body, keepalive: true, mode: 'no-cors' }); } catch (e) {}
+  }
+  function text(el) {
+    var t = el.innerText || el.getAttribute('aria-label') || el.title || (el.querySelector('img') || {}).alt || '';
+    return t.replace(/\s+/g, ' ').trim().slice(0, 60);
+  }
+  function who(el) {
+    var row = el.closest('li, tr');
+    var n = row && row.querySelector('.c-name, .l-name, .opp, .r-opp');
+    return n ? n.textContent.replace(/State champ/, '').replace(/\s+/g, ' ').trim() : '';
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest && e.target.closest('a[href], button, .find-results li');
+    if (!el || el.closest('[role=dialog]')) return;
+    if (el.matches('.find-results li')) return send('Name search', "Opened a wrestler's stats");
+    var t = text(el), href = el.getAttribute('href') || '';
+    if (el.tagName === 'A' && el.origin === location.origin && /\.(jpe?g|png|gif|webp|pdf)$/i.test(el.pathname)) {
+      var kind = /\/brackets\//.test(el.pathname) ? 'Bracket' : /\/results\//.test(el.pathname) ? 'Score sheet' : 'Photo';
+      var w = who(el);
+      return send(kind, w && w.indexOf(t) < 0 ? w + ' ' + t : (t || el.pathname.split('/').pop()));
+    }
+    if (el.tagName === 'A' && el.origin !== location.origin) return send('Outside link', t + ' (' + el.hostname.replace(/^www\./, '') + ')');
+    if (el.classList.contains('tier')) return send('Donate', t);
+    if (el.tagName === 'A' && /^#/.test(href)) return send('Jump on page', t);
+    send(el.tagName === 'BUTTON' ? 'Button' : 'Link', t);
+  }, true);
+  var find = document.getElementById('find-name'), timer = null, sent = false;
+  if (find) find.addEventListener('input', function () {
+    clearTimeout(timer);
+    if (sent || find.value.trim().length < 3) return;
+    timer = setTimeout(function () { sent = true; send('Name search', 'Searched for a name'); }, 1500);
+  });
+  document.addEventListener('submit', function (e) {
+    send('Form', e.target.id === 'alumni-form' ? 'Sign-up form sent' : (e.target.id || 'Form') + ' sent');
+  }, true);
+})();
+
 // Score sheets, brackets and clippings open in a viewer over the page instead
 // of a new tab or window. Runs before the per-page bracket popup handler and
 // stops it. A bracket PDF shows its picture copy (same name, .png); the big

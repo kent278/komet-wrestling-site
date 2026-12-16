@@ -105,6 +105,10 @@
     return m ? [+m[1], +m[2], +(m[3] || 0)] : null;
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function pct(w, l, t) {
+    var n = w + l + t;
+    return n ? ' (<strong>' + (100 * w / n).toFixed(1).replace(/\.0$/, '') + '%</strong> wins)' : '';
+  }
   function lbs(w) { return w ? w.replace('#', '') + ' lbs' : ''; }
 
   function summary(name, seasons) {
@@ -112,8 +116,8 @@
     var w = 0, l = 0, t = 0, have = 0;
     seasons.forEach(function (s) { var r = rec(s.record); if (r) { w += r[0]; l += r[1]; t += r[2]; have++; } });
     var bits = [];
-    if (lead) bits.push('Career <strong>' + lead.wins + '-' + lead.losses + '</strong>');
-    else if (have) bits.push('<strong>' + w + '-' + l + (t ? '-' + t : '') + '</strong> in ' + have + (have === 1 ? ' season' : ' seasons') + ' on file');
+    if (lead) bits.push('Career <strong>' + lead.wins + '-' + lead.losses + '</strong>' + pct(lead.wins, lead.losses, 0));
+    else if (have) bits.push('<strong>' + w + '-' + l + (t ? '-' + t : '') + '</strong>' + pct(w, l, t) + ' in ' + have + (have === 1 ? ' season' : ' seasons') + ' on file');
     var weights = seasons.map(function (s) { return parseInt(s.weight, 10); }).filter(function (n) { return n; });
     if (weights.length) {
       var lo = Math.min.apply(null, weights), hi = Math.max.apply(null, weights);

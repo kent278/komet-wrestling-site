@@ -39,7 +39,10 @@
   document.addEventListener('click', function (e) {
     var el = e.target.closest && e.target.closest('a[href], button, .find-results li');
     if (!el || el.closest('[role=dialog]')) return;
-    if (el.matches('.find-results li')) return send('Name search', "Opened a wrestler's stats");
+    if (el.matches('.find-results li')) {
+      lookedUp((el.querySelector('b') || {}).textContent);
+      return send('Name search', "Opened a wrestler's stats");
+    }
     var t = text(el), href = el.getAttribute('href') || '';
     if (el.tagName === 'A' && el.origin === location.origin && /\.(jpe?g|png|gif|webp|pdf)$/i.test(el.pathname)) {
       var kind = /\/brackets\//.test(el.pathname) ? 'Bracket' : /\/results\//.test(el.pathname) ? 'Score sheet' : 'Photo';
@@ -51,11 +54,26 @@
     if (el.tagName === 'A' && /^#/.test(href)) return send('Jump on page', t);
     send(el.tagName === 'BUTTON' ? 'Button' : 'Link', t);
   }, true);
-  var find = document.getElementById('find-name'), timer = null, sent = false;
+  // Names: once typing settles, a search that narrows to one or two wrestlers
+  // (or a tap on a result) counts as looking that wrestler up; a search with no
+  // match keeps what was typed, so missing alumni show up too. Once per page.
+  var find = document.getElementById('find-name'), timer = null, sent = false, seen = {};
+  function lookedUp(name) {
+    name = (name || '').replace(/\s+/g, ' ').trim();
+    if (!name || seen['L' + name]) return;
+    seen['L' + name] = 1;
+    send('Looked up', name);
+  }
   if (find) find.addEventListener('input', function () {
     clearTimeout(timer);
-    if (sent || find.value.trim().length < 3) return;
-    timer = setTimeout(function () { sent = true; send('Name search', 'Searched for a name'); }, 1500);
+    var q = find.value.replace(/\s+/g, ' ').trim();
+    if (q.length < 3) return;
+    timer = setTimeout(function () {
+      if (!sent) { sent = true; send('Name search', 'Searched for a name'); }
+      var names = Array.prototype.map.call(document.querySelectorAll('.find-results li b'), function (b) { return b.textContent; });
+      if (names.length && names.length <= 2) names.forEach(lookedUp);
+      else if (!names.length && !seen['N' + q.toLowerCase()]) { seen['N' + q.toLowerCase()] = 1; send('No match', q.slice(0, 40)); }
+    }, 1500);
   });
   document.addEventListener('submit', function (e) {
     send('Form', e.target.id === 'alumni-form' ? 'Sign-up form sent' : (e.target.id || 'Form') + ' sent');

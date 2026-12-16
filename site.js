@@ -71,3 +71,105 @@
     document.body.style.overflow = 'hidden';
   }, true);
 })();
+
+// Name search on the home page: each result shows that wrestler's stats from
+// the season rosters (weight, grade, record, state finish per year) plus a
+// career line. Details open on their own for one or two matches, or on a tap.
+(function () {
+  var results = document.querySelector('.find-results');
+  if (!results) return;
+  var roster = null, leaders = {};
+  fetch('data/roster-lookup.json').then(function (r) { return r.json(); }).then(function (d) { roster = d; draw(); });
+  fetch('data/career-leaders.json').then(function (r) { return r.json(); }).then(function (d) {
+    d.forEach(function (w) { leaders[w.name.toLowerCase()] = w; });
+    draw();
+  });
+
+  var css = document.createElement('style');
+  css.textContent =
+    '.find-results li{flex-direction:column;align-items:stretch;gap:6px}' +
+    '.find-results .fr-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}' +
+    '.fr-sum{color:#c9cee0;font-size:15px}' +
+    '.fr-sum strong{color:#fff}' +
+    '.fr-rows{display:none;margin:6px 0 2px;border-top:1px solid rgba(255,255,255,.12)}' +
+    '.fr-open .fr-rows{display:block}' +
+    '.fr-row{display:grid;grid-template-columns:56px 1fr 1fr 1fr 1.6fr;gap:8px;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:14px;color:#dfe2ee}' +
+    '.fr-row.fr-th{color:#8fa3e8;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}' +
+    '.fr-row .fr-gold{color:#f2c94c;font-weight:700}' +
+    '.fr-more{color:#8fa3e8;font-size:13px}' +
+    '@media (max-width:520px){.fr-row{grid-template-columns:44px .8fr .8fr 1fr 1.4fr;font-size:13px}}';
+  document.head.appendChild(css);
+
+  function rec(s) {
+    var m = /^(\d+)-(\d+)(?:-(\d+))?/.exec(s || '');
+    return m ? [+m[1], +m[2], +(m[3] || 0)] : null;
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function lbs(w) { return w ? w.replace('#', '') + ' lbs' : ''; }
+
+  function summary(name, seasons) {
+    var lead = leaders[name.toLowerCase()];
+    var w = 0, l = 0, t = 0, have = 0;
+    seasons.forEach(function (s) { var r = rec(s.record); if (r) { w += r[0]; l += r[1]; t += r[2]; have++; } });
+    var bits = [];
+    if (lead) bits.push('Career <strong>' + lead.wins + '-' + lead.losses + '</strong>');
+    else if (have) bits.push('<strong>' + w + '-' + l + (t ? '-' + t : '') + '</strong> in ' + have + (have === 1 ? ' season' : ' seasons') + ' on file');
+    var weights = seasons.map(function (s) { return parseInt(s.weight, 10); }).filter(function (n) { return n; });
+    if (weights.length) {
+      var lo = Math.min.apply(null, weights), hi = Math.max.apply(null, weights);
+      bits.push(lo === hi ? lo + ' lbs' : lo + ' to ' + hi + ' lbs');
+    }
+    var titles = seasons.filter(function (s) { return /^1st/.test(s.state); }).length;
+    var placed = seasons.filter(function (s) { return /state/i.test(s.state); }).length;
+    if (titles) bits.push('<strong>' + (titles > 1 ? titles + 'x ' : '') + 'state champion</strong>');
+    else if (placed) bits.push(placed + 'x at state');
+    return bits.join(' &middot; ');
+  }
+
+  function rows(seasons) {
+    return '<div class="fr-row fr-th"><span>Year</span><span>Weight</span><span>Grade</span><span>Record</span><span>State</span></div>' +
+      seasons.map(function (s) {
+        return '<div class="fr-row"><span>' + s.year + '</span><span>' + esc(lbs(s.weight)) + '</span><span>' + esc(s.grade) + '</span><span>' + esc(s.record) +
+          '</span><span' + (/^1st/.test(s.state) ? ' class="fr-gold"' : '') + '>' + esc(s.state) + '</span></div>';
+      }).join('');
+  }
+
+  function draw() {
+    if (!roster) return;
+    var items = results.querySelectorAll('li');
+    items.forEach(function (li) {
+      if (li.querySelector('.fr-sum')) return;
+      var b = li.querySelector('b');
+      if (!b) return;
+      var seasons = (roster[b.textContent.trim().toLowerCase()] || []).slice().sort(function (a, c) { return a.year - c.year; });
+      var head = document.createElement('div');
+      head.className = 'fr-head';
+      while (li.firstChild) head.appendChild(li.firstChild);
+      li.appendChild(head);
+      var sum = document.createElement('div');
+      sum.className = 'fr-sum';
+      var line = seasons.length ? summary(b.textContent.trim(), seasons) : '';
+      sum.innerHTML = line || '<span class="fr-more">No season stats on file yet.</span>';
+      if (seasons.length) sum.innerHTML += ' <span class="fr-more">&middot; season by season</span>';
+      li.appendChild(sum);
+      if (seasons.length) {
+        var box = document.createElement('div');
+        box.className = 'fr-rows';
+        box.innerHTML = rows(seasons);
+        li.appendChild(box);
+      }
+    });
+    if (items.length && items.length <= 2) items.forEach(function (li) { if (li.querySelector('.fr-rows')) li.classList.add('fr-open'); });
+  }
+  new MutationObserver(draw).observe(results, { childList: true });
+
+  // Tapping a result opens its season-by-season stats instead of scrolling
+  // away to the year grid; the matching years still light up.
+  document.addEventListener('click', function (e) {
+    var li = e.target.closest && e.target.closest('.find-results li');
+    if (!li || e.target.closest('a') || !li.querySelector('.fr-rows')) return;
+    e.stopImmediatePropagation();
+    li.classList.toggle('fr-open');
+    li.dispatchEvent(new MouseEvent('mouseenter'));
+  }, true);
+})();
